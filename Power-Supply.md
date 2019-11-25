@@ -109,3 +109,8 @@ It is worth to note that if the LM1117-style pinout is used, the central pad is 
 
 ### Reset controller
 While the original PSU monitors both the 8v and 3.3v circuits, it might be worth simply monitoring the 3.3v power rail. This results in easier logic to put in place. The [MCP100-315](http://ww1.microchip.com/downloads/en/devicedoc/11187f.pdf) is a good candidate.
+
+### BoM
+Here is a digikey-only shopping cart for all the components, minus the PCB and the heatsinks: https://www.digikey.com/short/pv452t
+
+Most if not all of the components might be available for less in other locations, such as Amazon or eBay, as per links throughout this page.
