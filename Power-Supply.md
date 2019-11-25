@@ -11,11 +11,13 @@ The power supply of the PS1 is an all-in-one provider for the following:
 * Delays and monitors the reset logic through a supervisor chip.
 * Provides power and reset logic to the motherboard through a 5-pin cable.
 
-The final pinout of the power plug ends to be always the same on all versions of the console:
+The final pinout of the power plug ends to be always the same on most versions of the console:
 
 | 1  | 2   | 3    | 4   | 5     |
 |----|-----|------|-----|-------|
 | 8V | GND | 3.3V | GND | !RESET|
+
+Some of the early models have a different 7-pins plug, and this requires investigation.
 
 The motherboard then breakouts the power plug into the following subrails:
 
