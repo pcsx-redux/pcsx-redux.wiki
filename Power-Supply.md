@@ -53,3 +53,57 @@ The reset controller chip on the PSU will do 3 things:
 * Debounce and ensure a minimum reset delay on power up and user reset
 
 During testing, not providing a proper reset signal will sometime result in bootup glitches, up to complete system freeze.
+
+### Power consumption
+Preliminary tests shows that the console is consuming about one amp with no accessories connected. Further analysis is required.
+
+# Building a replacement
+
+## Rationale
+
+There are several reasons why one would want to replace the original PSU with something different.
+
+* The power on switch is AFTER is transformer, meaning that the AC domestic voltage section of the PSU is always energized and flowing through the transformer's coil. This has two consequences:
+    * The PS1 will always consume electricity, even its main button is powered off, which is a waste of power.
+    * When working on the system with the plastic shell removed means there is an exposed AC domestic voltage lingering around, even when the console is turned off, which can prove dangerous.
+* One may want to remotely turn the console on or off, or reset it remotely, for automation purposes. Note that asserting the reset line low means that the various memory chips aren't erased, which can be useful in some debugging scenarios. Also, the PIO port won't lose power during a reset.
+* One may want to replace a defective power supply board.
+* Using DC 12v as a power input can sometimes be more accessible than AC domestic.
+
+## Components
+
+### Power supply
+While the console shouldn't require too high of a power supply, a strong 5A 12v power supply is considered, such as https://www.amazon.com/gp/product/B01461MOGQ/
+
+### Power barrel
+In order to build a compact, versatile and flexible replacement PSU, it is best to simply use two holes on the PCB to provide power. Then, one can simply use the power connection of their choice. Still, a typical 5.5x2.1mm connector, as a pigtail wire is probably a wise choice: https://www.amazon.com/dp/B0768V9V5Q
+
+### Relay / diode
+The soft power on sequence will be handled through a solid state relay, such as the KF0602D. This provides the added feature of having several built-in diodes, protecting against backward currents, in case the power supply is wired wrong.
+
+Datasheet: https://www.jameco.com/Jameco/Products/ProdDS/172591-Revised.pdf
+Source: https://www.amazon.com/gp/product/B00B888WVC/
+
+### 8v regulator
+The [LM7808](http://www.ti.com/lit/ds/symlink/lm7800.pdf) in TO-220 package is considered, but any 8v LDO regulator should do the trick nicely. The typical pinout is going to be
+
+| 1  | 2   | 3    |
+|----|-----|------|
+| Input | GND | Output |
+
+### 3.3v regulator
+There are several competing standards when it comes to 3.3v regulation, with regards to pinouts. Some are available with the same pinout as the [LM7800 series](http://www.ti.com/lit/ds/symlink/lm7800.pdf) as described above, such as the [AZ2940-3.3](https://www.diodes.com/assets/Datasheets/AZ2940.pdf). But the most common, the [LM1117-3.3](http://www.ti.com/lit/ds/symlink/lm1117.pdf) (or its cousin, the [AMS1117-3.3](https://www.amazon.com/gp/product/B07WSLM1P4/)) is unfortunately different from other sorts of regulators:
+
+| 1  | 2   | 3    |
+|----|-----|------|
+| GND | Output | Input |
+
+Since the 3.3v regulator will soak 8.7v worth of power, it may emit a non-trivial amount of heat, and also consume more power than needed. It might be worth investigating buck regulators for the 3.3v power rail. The [TIDA-00947](http://www.ti.com/tool/TIDA-00947) demonstration board from Texas Instruments, centered around a [TPS54202](http://www.ti.com/lit/ds/symlink/tps54202.pdf) buck regulator could be worth such investigation, given its low EMI, and TO-220-style package.
+
+### Heat sinks
+Heat sinks should be considered, such as https://www.amazon.com/gp/product/B07G5ZV2J7/
+
+It is worth to note that if the LM1117-style pinout is used, the central pad is going to be energized with 3.3v, instead of being grounded like with the other pinout. Care needs to be taken.
+
+### Reset controller
+While the original PSU monitors both the 8v and 3.3v circuits, it might be worth simply monitoring the 3.3v power rail. This results in easier logic to put in place. The [MCP100-315](http://ww1.microchip.com/downloads/en/devicedoc/11187f.pdf) is a good candidate.
