@@ -79,10 +79,7 @@ While the console shouldn't require too high of a power supply, a strong 5A 12v 
 In order to build a compact, versatile and flexible replacement PSU, it is best to simply use two holes on the PCB to provide power. Then, one can simply use the power connection of their choice. Still, a typical 5.5x2.1mm connector, as a pigtail wire is probably a wise choice: https://www.amazon.com/dp/B0768V9V5Q
 
 ### Relay / diode
-The soft power on sequence will be handled through a solid state relay, such as the KF0602D. This provides the added feature of having several built-in diodes, protecting against backward currents, in case the power supply is wired wrong.
-
-Datasheet: https://www.jameco.com/Jameco/Products/ProdDS/172591-Revised.pdf
-Source: https://www.amazon.com/gp/product/B00B888WVC/
+The soft power on sequence will be handled through a solid state relay, such as the [KF0602D](https://www.jameco.com/Jameco/Products/ProdDS/172591-Revised.pdf). This provides the added feature of having several built-in diodes, protecting against backward currents, in case the power supply is wired wrong.
 
 ### 8v regulator
 The [LM7808](http://www.ti.com/lit/ds/symlink/lm7800.pdf) in TO-220 package is considered, but any 8v LDO regulator should do the trick nicely. The typical pinout is going to be
