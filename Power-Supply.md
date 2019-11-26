@@ -18,6 +18,7 @@ The final pinout of the power plug ends to be always the same on most versions o
 | 8V | GND | 3.3V | GND | !RESET |
 
 Some of the early models have a different 7-pins plug, with the following pinout:
+
 | 1  | 2   | 3    | 4   | 5    | 6   | 7      |
 |----|-----|------|-----|------|-----|--------|
 | 8V | GND | 3.3V | GND | 3.3V | GND | !RESET |
