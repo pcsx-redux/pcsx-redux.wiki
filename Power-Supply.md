@@ -175,3 +175,8 @@ And when using logic, one can simply provide a 3.3v signal to PON to activate th
 
 ### Considerations
 When using the LM1117-3.3 pinout, as well as a heat sink, that heat sink will be energized at 3.3v, and will also be physically close to the 8v regulator's heat sink, which will be grounded. Care needs to be taken to avoid these two to touch, which can be done by using kapton tape on the side of the heat sinks, to insulate them from each other.
+
+## Future work
+Version 2 of this PCB might add the following:
+* Full board replacement. This would require measuring the official board, and finding appropriate buttons for reset and power on.
+* Advanced reset and power on logic. This could leverage for example the ESP-01 board, to toggle power on and reset through Wi-Fi, or using an FT232, to do this via USB and its GPIO.
