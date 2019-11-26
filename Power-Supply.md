@@ -162,7 +162,7 @@ And finally, this is the main controlling header. The "VIN" pin is a direct line
 
 This arrangement enables using either plain switches, or some more advanced logic. When using switches, an on/off switch needs to be placed between pins "VIN" and "PON", or a simple jumper for continuous operation. This will activate the relay using the 12v input, which should be more than enough for the purpose of the operation. And if desired, a momentary switch can be placed between pins "GND" and "RST".
 
-And when using logic, one can simply provide a 3.3v signal to PON to activate the relay, and sink RST to ground in order to issue a reset. VIN can potentially be used with its own circuitry to power on said advanced logic, and 3V3 may be used to monitor the status of the power output. It is important to realize that if using external logic to reset the motherboard, it'll need to sink up to 4mA of current, due to the 1k pullup on the motherboard.
+And when using logic, one can simply provide a 3.3v signal to PON to activate the relay, and sink RST to ground in order to issue a reset. VIN can potentially be used with its own circuitry to power on said advanced logic, and 3V3 may be used to monitor the status of the power output. It is important to realize that if using external logic to reset the motherboard, it'll need to sink up to 4mA of current, due to the 1k pullup on the motherboard. Also, it shouldn't try to assert that signal high, but rather, leave it to be high impedance instead.
 
 [[images/PSXPWR/ctrl.png]]
 
