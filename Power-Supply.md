@@ -174,11 +174,11 @@ And when using logic, one can simply provide a 3.3v signal to PON to activate th
 [[images/PSXPWR/ctrl.png]]
 
 ### Considerations
-When using the LM1117-3.3 pinout, as well as a heat sink, that heat sink will be energized at 3.3v, and will also be physically close to the 8v regulator's heat sink, which will be grounded. Care needs to be taken to avoid these two to touch, which can be done by using kapton tape on the side of the heat sinks, to insulate them from each other.
+* When using the LM1117-3.3 pinout, as well as a heat sink, that heat sink will be energized at 3.3v, and will also be physically close to the 8v regulator's heat sink, which will be grounded. Care needs to be taken to avoid these two to touch, which can be done by using kapton tape on the side of the heat sinks, to insulate them from each other.
 
-This module hasn't been extensively tested. There might be issue that'd arise in certain peak usage, caused for example by a brown out of one of the regulators.
+* This module hasn't been extensively tested. There might be issue that'd arise in certain peak usage, caused for example by a brown out of one of the regulators, noise from the lack of proper filtering, or glitches from the lack of the 8v rail monitoring. 
 
-Also, it's fairly crude compared with the original power supply, meaning there is less filtering done here. This might introduce more noise than what the original PSU would do.
+* Given the work to be done by the module, it might be wise to fabricate the pcb using 2oz copper. 
 
 ### Result
 
