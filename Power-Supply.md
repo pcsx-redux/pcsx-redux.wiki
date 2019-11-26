@@ -123,3 +123,55 @@ There are two variants of the proposed design, one for each pinout of the 3.3v r
 
 Both variants have exactly the same assembly layout.
 
+### Global overview
+
+[[images/PSXPWR/overview.png]]
+
+### Motherboard header
+This is the header for connecting to the motherboard. The connector should be keyed the same was as the 5-pins connector for the PSU. It should be fairly easy to extend this to the 7-pins connector used by the PU-8 version of the motherboard.
+
+[[images/PSXPWR/connector.png]]
+
+### Power on indicator
+This is an optional power on led indicator. The right footprint is for a resistor, that connects to the 3.3v rail. Just use the appropriate resistor value for the LED you'd be adding.
+
+[[images/PSXPWR/led.png]]
+
+### Regulators
+Each regulator uses this pattern. The arrows indicate the flow of current. An arrow from the capacitor to the regulator indicates this is the input capacitor. An arrow from the regulator to the capacitor indicates this is the output capacitor. The following capacitors are recommended:
+
+* 8v regulator in: 0.47uF
+* 8v regulator out: 0.1uF
+* 3.3v regulator in: 0.1uF
+* 3.3v regulator out: 10uF
+
+The pinout is described on the side, to distinguish between Variant 1 and 2. I for Input, O for Output, and G for Ground.
+
+[[images/PSXPWR/regulator.png]]
+
+### Power input
+The voltage input goes to this header on the left. Please note the polarity, and you probably need at least 12v to accommodate the dropout of the 8v regulator.
+
+[[images/PSXPWR/input.png]]
+
+### Reset chip
+This is the location for the MCP100-315DI/TO reset controller chip. The layout is using the "D" bondout layout.
+
+[[images/PSXPWR/reset-ctrl.png]]
+
+### Relay
+This is where the solid state relay goes. The footprint is tuned for the KF0602D, but it should accommodate other similar relays.
+
+[[images/PSXPWR/relay.png]]
+
+### Controlling header
+And finally, this is the main controlling header. The "VIN" pin is a direct line from the voltage in. The "PON" pin is the activation pin of the relay. The "GND" pin goes to ground. The "RST" pin is the !RESET signal line. And the 3V3 pin is the output of the 3.3v regulator.
+
+This arrangement enables using either plain switches, or some more advanced logic. When using switches, an on/off switch needs to be placed between pins "VIN" and "PON", or a simple jumper for continuous operation. This will activate the relay using the 12v input, which should be more than enough for the purpose of the operation. And if desired, a momentary switch can be placed between pins "GND" and "RST".
+
+And when using logic, one can simply provide a 3.3v signal to PON to activate the relay, and sink RST to ground in order to issue a reset. VIN can potentially be used with its own circuitry to power on said advanced logic, and 3V3 may be used to monitor the status of the power output. It is important to realize that if using external logic to reset the motherboard, it'll need to sink up to 4mA of current, due to the 1k pullup on the motherboard. Also, it shouldn't try to assert that signal high, but rather, leave it to be high impedance instead.
+
+[[images/PSXPWR/ctrl.png]]
+
+### Considerations
+When using the LM1117-3.3 pinout, as well as a heat sink, that heat sink will be energized at 3.3v, and will also be physically close to the 8v regulator's heat sink, which will be grounded. Care needs to be taken to avoid these two to touch, which can be done by using kapton tape on the side of the heat sinks, to insulate them from each other.
