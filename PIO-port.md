@@ -67,6 +67,44 @@ The architecture of the PSX busses are really similar to that of the [ISA bus](h
 The main differences are:
 
 * 3.3v and 8v power lines
-* !RESET - this line can be used as an inout, using an open collector. Setting it to ground will reset the console.
-* !CS0 - unlike the ISA bus, the PSX CPU will indicate it wants to write to the PIO port using this "Chip Select" signal.
+* `!RESET` - this line can be used as an inout, using an open collector. Setting it to ground will reset the console.
+* `!CS0` - unlike the ISA bus, the PSX CPU will indicate it wants to write to the PIO port using this "Chip Select" signal.
 * I2S audio - this is a direct input line into the SPU. It's possible to inject an audio stream into the console's audio output through it.
+
+## Connectors
+Sony used proprietary connectors for the PIO port, that are loosely based off 68-pins SCSI connectors. The corresponding SCSI connector would be the [68-contact VHDCI connector](https://en.wikipedia.org/wiki/Very-high-density_cable_interconnect).
+
+It is made of plastic, and unlike the VHDCI SCSI connector, isn't keyed on the sides, making it theoretically possible to plug it the wrong way: the VHDCI SCSI connector is trapezoidal, whereas the PSX connector is rectangular.
+
+[[images/PIO/cart.jpg]]
+
+There are lots of mating connectors, depending on the manufacturer of the cheat cart. Some variations of the connector still have the diagonal inset at the base, proof that whomever built it was simply reusing the VHDCI design:
+
+[[images/PIO/diagonal.jpg]]
+
+The change in the shape from the VHDCI design makes the walls very thin, rendering them brittle and fragile. It isn't uncommon for a PlayStation cart to have its connector broken due to being bent when unplugging.
+
+[[images/PIO/cracked.jpg]]
+
+## Usage
+There are many different carts available for the PlayStation that connect onto the PIO port. They all function using the same principle. With the default BIOS settings, the !CS0 line is going low when the CPU tries to access data located at 0x1f000000, 0x9f000000 or 0xbf000000, up to 512KB. At boot time, right after its crt0 is done running, and probably somewhere at the top of its `main()` function, the BIOS does approximately run the following code:
+
+```C
+if (memcpy(0x1f000084, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
+  (((void)(*)())0x1f000080)();
+}
+```
+
+Then, as the shell is done executing, and has returned to the BIOS to execute the loaded disc, the BIOS does run the following code:
+
+```C
+if (memcpy(0x1f000004, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
+  (((void)(*)())0x1f000000)();
+}
+```
+
+In both cases, this allows a cart plugged on the PIO port to interfere with the boot process, injecting code before and after the shell.
+
+In its simplest form, a working cart for the PlayStation can be a ROM chip connected to the A0-Axx, D0-D7, !RD, and !CS0 lines.
+
+Most carts contain a few more devices however, so a PLA, a CPLD or equivalent logic comparison system is required to multiplex the !CS0 line into the various devices, subdividing the address space accordingly by comparing the proper address lines.
