@@ -108,3 +108,30 @@ In both cases, this allows a cart plugged on the PIO port to interfere with the 
 In its simplest form, a working cart for the PlayStation can be a ROM chip connected to the A0-Axx, D0-D7, !RD, and !CS0 lines.
 
 Most carts contain a few more devices however, so a PLA, a CPLD or equivalent logic comparison system is required to multiplex the !CS0 line into the various devices, subdividing the address space accordingly by comparing the proper address lines.
+
+## Control registers
+
+At boot time, the BIOS runs approximately the following code to setup the PIO port:
+
+```C
+*((volatile uint32_t *) 0x1f801000) = 0x1f000000;
+*((volatile uint32_t *) 0x1f801008) = 0x0013243f;
+```
+
+This can be altered at run time, and have the following meanings: The first hardware register indicates the memory address at which the PIO port starts, and thus is a direct 32 bits address. The second register controls the width of the address bus, the read and write delays, and various other flags.
+
+These are the currently known flags for that second register:
+
+|Bits range|Meaning|
+|-|-|
+|0-3|Write delay - number of cycles-1 to strobe !WR low for. 15 by default on the PIO. A value of 2 seems optimal with modern hardware, giving approximately 80ns of strobing time.|
+|4-7|Read delay - number of cycles-1 to strobe !RD low for. 3 by default on the PIO. A value of 2 seems optimal with modern hardware, giving approximately 80ns of strobing time.|
+|8|Recovery period? Off by default for PIO|
+|9|Hold period? Off by default for PIO|
+|10|Float period? On by default for PIO|
+|11|Pre-strobe period? Off by default for PIO|
+|12|Access type: 0 = 8bits, 1 = 16bits, off by default for PIO|
+|13|Address Increment? On by default for PIO. Disabling this means that a 16 or 32 bits access will be split in 8-bits access on the same address. Can be useful to disable temporarily in order to send large amount of data to an external communication, as sending 32 bits directly is slightly faster than writing 4 individual bytes, as the !CS0 line doesn't have to strobe during the whole 32 bits.|
+|14|??|
+|15|Extended delay? Off by default on the PIO.|
+|16-??|Bus width. Default is 19 for 512kB access. Maximum theoretical is 24, thus needs a maximum of 5 bits to hold this value. Actual maximum without changing the base address is 23, or 8MB, as more would collide with the hardware registers themselves. Maybe some of the upper bits of this register are used for DMA.|
