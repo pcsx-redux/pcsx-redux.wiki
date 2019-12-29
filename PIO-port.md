@@ -68,7 +68,7 @@ The main differences are:
 
 * 3.3v and 8v power lines
 * `!RESET` - this line can be used as an inout, using an open collector. Setting it to ground will reset the console.
-* `!CS0` - unlike the ISA bus, the PSX CPU will indicate it wants to write to the PIO port using this "Chip Select" signal.
+* `!CS0` - unlike the ISA bus, the PSX CPU will indicate it wants to read or write a specific component on its bus using "Chip Select" signals. `!CS0` is solely used for the PIO port, and no other device on the motherboard.
 * I2S audio - this is a direct input line into the SPU. It's possible to inject an audio stream into the console's audio output through it.
 
 ## Connectors
