@@ -74,7 +74,7 @@ The main differences are:
 ## Connectors
 Sony used proprietary connectors for the PIO port, that are loosely based off 68-pins SCSI connectors. The corresponding SCSI connector would be the [68-contact VHDCI connector](https://en.wikipedia.org/wiki/Very-high-density_cable_interconnect).
 
-It is made of plastic, and unlike the VHDCI SCSI connector, isn't keyed on the sides, making it theoretically possible to plug it the wrong way: the VHDCI SCSI connector is trapezoidal, whereas the PSX connector is rectangular.
+The motherboard connector is made of a mix of metal and plastic, and the cart connectors are usually seen made of plastic. Unlike the VHDCI SCSI connector, they aren't keyed on the sides, making it theoretically possible to plug it the wrong way: the VHDCI SCSI connector is trapezoidal, whereas the PSX connector is rectangular.
 
 [[images/PIO/cart.jpg]]
 
@@ -85,6 +85,8 @@ There are lots of mating connectors, depending on the manufacturer of the cheat 
 The change in the shape from the VHDCI design makes the walls very thin, rendering them brittle and fragile. It isn't uncommon for a PlayStation cart to have its connector broken due to being bent when unplugging.
 
 [[images/PIO/cracked.jpg]]
+
+Interestingly, this design makes it possible to plug a rectangular female cart plug into a trapezoidal VHDCI female connector.
 
 ## Usage
 There are many different carts available for the PlayStation that connect onto the PIO port. They all function using the same principle. With the default BIOS settings, the !CS0 line is going low when the CPU tries to access data located at 0x1f000000, 0x9f000000 or 0xbf000000, up to 512KB. At boot time, right after its crt0 is done running, and probably somewhere at the top of its `main()` function, the BIOS does approximately run the following code:
