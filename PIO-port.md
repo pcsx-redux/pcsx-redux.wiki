@@ -26,7 +26,8 @@ Some modifications exist to this PIO port that we will discuss in details. The p
 | signal | number | number | signal | comment |
 |-|-|-|-|-|
 | GND | 1 | 35 | GND | These are strong ground signals, meant for power distribution |
-| DREQ5 | 2 | 36 | DACK5 | |
+| !RESET | 2 | 36 | DACK5 | |
+| DREQ5 | 3 | 37 | !IN10 | |
 | !CS0 | 4 | 38 | !SWR1 | |
 | SBEN | 5 | 39 | !CS2 | These are weak ground signals, that can easily be cut to add the SBEN and !CS2 signals |
 | D0 | 6 | 40 | D1 | |
@@ -55,6 +56,17 @@ Some modifications exist to this PIO port that we will discuss in details. The p
 | A22 | 26 | 63 | A23 | |
 | !SRD | 30 | 64 | !SWR0 | |
 | !IN2 | 31 | 65 | !CS5 | These are non-connected signals, that are commonly reused to redirect the !IN2 and !CS5 signals |
-| CLK | 32 | 66 | LRCLK | |
+| SYSCLK1 | 32 | 66 | LRCLK | |
 | BCLK | 33 | 67 | SDIN | |
 | GND | 34 | 68 | GND | These are strong ground signals, meant for power distribution |
+
+## Signals signification
+
+The architecture of the PSX busses are really similar to that of the [ISA bus](https://en.wikipedia.org/wiki/Industry_Standard_Architecture), and thus share a lot of common features. These common features are the clock, read and write signals, DMA ACK and REQ signals, interrupt line, 16 bits data bus, and 24 bits address bus. The clock is a direct line from the clock signal of the motherboard, and runs at 33.8688Mhz, as soon as the motherboard has power, regardless of the !RESET signal state. All of these signals work exactly the same as described in the ISA architecture.
+
+The main differences are:
+
+* 3.3v and 8v power lines
+* !RESET - this line can be used as an inout, using an open collector. Setting it to ground will reset the console.
+* !CS0 - unlike the ISA bus, the PSX CPU will indicate it wants to write to the PIO port using this "Chip Select" signal.
+* I2S audio - this is a direct input line into the SPU. It's possible to inject an audio stream into the console's audio output through it.
