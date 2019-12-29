@@ -91,7 +91,7 @@ There are many different carts available for the PlayStation that connect onto t
 
 ```C
 if (memcpy(0x1f000084, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
-  (((void)(*)())0x1f000080)();
+  ((void(*)(void))0x1f000080)();
 }
 ```
 
@@ -99,7 +99,7 @@ Then, as the shell is done executing, and has returned to the BIOS to execute th
 
 ```C
 if (memcpy(0x1f000004, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
-  (((void)(*)())0x1f000000)();
+  ((void(*)(void))0x1f000000)();
 }
 ```
 
@@ -126,11 +126,11 @@ These are the currently known flags for that second register:
 |-|-|
 |0-3|Write delay - number of cycles-1 to strobe !WR low for. 15 by default on the PIO. A value of 2 seems optimal with modern hardware, giving approximately 80ns of strobing time.|
 |4-7|Read delay - number of cycles-1 to strobe !RD low for. 3 by default on the PIO. A value of 2 seems optimal with modern hardware, giving approximately 80ns of strobing time.|
-|8|Recovery period? Off by default for PIO|
-|9|Hold period? Off by default for PIO|
-|10|Float period? On by default for PIO|
-|11|Pre-strobe period? Off by default for PIO|
-|12|Access type: 0 = 8bits, 1 = 16bits, off by default for PIO|
+|8|Recovery period? Off by default for PIO.|
+|9|Hold period? Off by default for PIO.|
+|10|Float period? On by default for PIO.|
+|11|Pre-strobe period? Off by default for PIO.|
+|12|Access type: 0 = 8bits, 1 = 16bits, off by default for PIO.|
 |13|Address Increment? On by default for PIO. Disabling this means that a 16 or 32 bits access will be split in 8-bits access on the same address. Can be useful to disable temporarily in order to send large amount of data to an external communication, as sending 32 bits directly is slightly faster than writing 4 individual bytes, as the !CS0 line doesn't have to strobe during the whole 32 bits.|
 |14|??|
 |15|Extended delay? Off by default on the PIO.|
