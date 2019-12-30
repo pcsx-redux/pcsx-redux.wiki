@@ -1,5 +1,4 @@
-# PIO port
-## Background
+# Background
 
 Some versions of the PlayStation console have a port on the back labeled "Parallel I/O", pictured here:
 
@@ -11,7 +10,7 @@ The port was present on all versions of the console, up until the SCPH-900x vers
 
 There is a lot of documentation about this port available online, but this page will be repeating it for the sake of consistency and cross referencing.
 
-## Pinout
+# Pinout
 
 The 68 pins are labeled left to right first, then top to bottom, as pictured:
 
@@ -60,7 +59,7 @@ Some modifications exist to this PIO port that we will discuss in details. The p
 | BCLK | 33 | 67 | SDIN | |
 | GND | 34 | 68 | GND | These are strong ground signals, meant for power distribution |
 
-## Signals signification
+# Signals signification
 
 The architecture of the PSX busses are really similar to that of the [ISA bus](https://en.wikipedia.org/wiki/Industry_Standard_Architecture), and thus share a lot of common features. These common features are the clock, read and write signals, DMA ACK and REQ signals, interrupt line, 16 bits data bus, and 24 bits address bus. The clock is a direct line from the clock signal of the motherboard, and runs at 33.8688Mhz, as soon as the motherboard has power, regardless of the !RESET signal state. All of these signals work exactly the same as described in the ISA architecture.
 
@@ -71,7 +70,7 @@ The main differences are:
 * `!CS0` - unlike the ISA bus, the PSX CPU will indicate it wants to read or write a specific component on its bus using "[Chip Select](https://en.wikipedia.org/wiki/Chip_select)" signals. `!CS0` is solely used for the PIO port, and no other device on the motherboard, thus a read on the PIO address space with no device connected to the bus will result in a 0xff high impedance read.
 * I²S audio - the `LRCLK`, `BCLK` and `SDIN` signals form an [I²S](https://en.wikipedia.org/wiki/I%C2%B2S) input, running in stereo, 16 bits, at 44.1 kHz. It's possible to inject an audio stream into the console's audio output through it. The console drives the `LRCLK` and `BCLK` signals, while expecting audio data on the `SDIN` line.
 
-## Connectors
+# Connectors
 Sony used proprietary connectors for the PIO port, that are loosely based off 68-pins SCSI connectors. The corresponding SCSI connector would be the [68-contact VHDCI connector](https://en.wikipedia.org/wiki/Very-high-density_cable_interconnect).
 
 The motherboard connector is made of a mix of metal and plastic, and the cart connectors are usually seen made of plastic. Unlike the VHDCI SCSI connector, they aren't keyed on the sides, making it theoretically possible to plug it the wrong way: the VHDCI SCSI connector is trapezoidal, whereas the PSX connector is rectangular.
@@ -91,7 +90,7 @@ Interestingly, this design makes it possible to plug a rectangular female cart p
 
 [Some effort have been made to try and find replacement for these plugs](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-port-replacement).
 
-## Usage
+# Usage
 There are many different carts available for the PlayStation that connect onto the PIO port. They all function using the same principle. With the default BIOS settings, the !CS0 line is going low when the CPU tries to access data located at 0x1f000000, 0x9f000000 or 0xbf000000, up to 512KB. At boot time, right after its crt0 is done running, and probably somewhere at the top of its `main()` function, the BIOS does approximately run the following code:
 
 ```C
@@ -114,7 +113,7 @@ In its simplest form, a working cart for the PlayStation can be a ROM chip conne
 
 Most carts contain a few more devices however, so a PLA, a CPLD or equivalent logic comparison system is required to multiplex the !CS0 line into the various devices, subdividing the address space accordingly by comparing the proper address lines.
 
-## Control registers
+# Control registers
 
 At boot time, the BIOS runs approximately the following code to setup the PIO port:
 
