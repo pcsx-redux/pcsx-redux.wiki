@@ -85,6 +85,7 @@ There are lots of mating connectors, depending on the manufacturer of the cheat 
 The change in the shape from the VHDCI design makes the walls very thin, rendering them brittle and fragile. It isn't uncommon for a PlayStation cart to have its connector broken due to being bent when unplugging.
 
 [[images/PIO/cracked.jpg]]
+[[images/PIO/broken.jpg]]
 
 Interestingly, this design makes it possible to plug a rectangular female cart plug into a trapezoidal VHDCI male connector.
 
