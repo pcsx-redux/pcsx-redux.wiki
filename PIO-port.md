@@ -70,6 +70,8 @@ The main differences are:
 * `!CS0` - unlike the ISA bus, the PSX CPU will indicate it wants to read or write a specific component on its bus using "[Chip Select](https://en.wikipedia.org/wiki/Chip_select)" signals. `!CS0` is solely used for the PIO port, and no other device on the motherboard, thus a read on the PIO address space with no device connected to the bus will result in a 0xff high impedance read.
 * I²S audio - the `LRCLK`, `BCLK` and `SDIN` signals form an [I²S](https://en.wikipedia.org/wiki/I%C2%B2S) input, running in stereo, 16 bits, at 44.1 kHz. It's possible to inject an audio stream into the console's audio output through it. The console drives the `LRCLK` and `BCLK` signals, while expecting audio data on the `SDIN` line.
 
+There are a few more devices connected to the same bus: the CD-Rom controller, the SPU, and the boot PROM, also known as BIOS. Each of these have their own CS and interrupt lines, none of them being exposed to the PIO connector, unless one installs a [Switch Board](https://github.com/grumpycoders/pcsx-redux/wiki/Switch-Board) to redirect them to the PIO connector.
+
 # Connectors
 Sony used proprietary connectors for the PIO port, that are loosely based off 68-pins SCSI connectors. The corresponding SCSI connector would be the [68-contact VHDCI connector](https://en.wikipedia.org/wiki/Very-high-density_cable_interconnect).
 
