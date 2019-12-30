@@ -30,4 +30,11 @@ The CPLD also listens on the `A22` to `A16` high address lines, the `A4` to `A0`
 
 It has a hookup to the `!RESET` line, which is technically a inout, as the CPLD might be able to trigger a hard reset of the PlayStation.
 
+A 12Mhz clock is present on the PCB, in order to drive the FT2232H and the CH375B. This clock line is also connected to the CPLD.
+
 And finally, there are 10 GPIO pins connected to the CPLD and exposed on the top of the PCB, for debugging purposes.
+
+# FT2232H
+The [FT2232H](https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232H.pdf) is a powerful and versatile USB chip, which happens to have a "CPU-style FIFO" mode, that's exactly what the PlayStation bus is. It features two ports, named A and B, and both have been connected to the CPLD data bus, directly or indirectly. Each of these ports can be individually driven off a computer using the [FTDI D2XX](https://www.ftdichip.com/Drivers/D2XX.htm) drivers, and very little code.
+
+Each port can also act as a JTAG programmer, using the [xc3sprog](http://xc3sprog.sourceforge.net/hardware.php) software. The CPLD's jtag is indirectly connected to the FT2232H's port A, thus making it possible to reprogram the CPLD through the FT2232H. The way this is currently set up means it's possible to use xc3sprog using the "bbv2" cable. See below the JTAG section for more details on this feature.
