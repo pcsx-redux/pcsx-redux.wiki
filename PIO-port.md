@@ -88,6 +88,8 @@ The change in the shape from the VHDCI design makes the walls very thin, renderi
 
 Interestingly, this design makes it possible to plug a rectangular female cart plug into a trapezoidal VHDCI male connector.
 
+[Some effort have been made to try and find replacement for these plugs](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-port-replacement).
+
 ## Usage
 There are many different carts available for the PlayStation that connect onto the PIO port. They all function using the same principle. With the default BIOS settings, the !CS0 line is going low when the CPU tries to access data located at 0x1f000000, 0x9f000000 or 0xbf000000, up to 512KB. At boot time, right after its crt0 is done running, and probably somewhere at the top of its `main()` function, the BIOS does approximately run the following code:
 
