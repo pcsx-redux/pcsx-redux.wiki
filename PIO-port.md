@@ -27,7 +27,7 @@ Some modifications exist to this PIO port that we will discuss in details. The p
 |-|-|-|-|-|
 | GND | 1 | 35 | GND | These are strong ground signals, meant for power distribution |
 | !RESET | 2 | 36 | DACK5 | |
-| DREQ5 | 3 | 37 | !IN10 | |
+| DREQ5 | 3 | 37 | !INT10 | |
 | !CS0 | 4 | 38 | !SWR1 | |
 | SBEN | 5 | 39 | !CS2 | These are weak ground signals, that can easily be cut to add the SBEN and !CS2 signals |
 | D0 | 6 | 40 | D1 | |
