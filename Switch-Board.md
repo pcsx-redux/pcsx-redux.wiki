@@ -17,7 +17,7 @@ In order to replace the BIOS of the machine from the PIO port, a similar modific
 
 Here are some installation instructions for the PU-18 PCB. More research would be necessary to provide similar instructions for other versions, but to identify the `!CS2` line, it's on pin 22 of the 32 pins IC102 BIOS chip, and there's supposed to be an inline resistor between the rom chip and the CPU, intended to slow the signal down ever so slightly.
 
-Location of the CS2 line on the overall PU-18 motherboard:
+Location of the CS2 line on the overall PU-18 motherboard: (open images in a new tab to see them in full size)
 
 [[images/PIO/pu-18-cs2.jpg]]
 
@@ -35,3 +35,5 @@ Overall installation picture:
 
 # Dual Switch Board
 With the installation above, it becomes technically impossible to hook both into the bios, and still be able to use the PSIO cart. The solution to this conundrum however can be simply to install two Switch Board, and a SPDT switch to flip the EN line between the two. Since the Switch Board has a pulldown on its EN pin, only one of them will be active at a single time.
+
+An even crazier idea would be to chain a 3rd Switch Board with for example an ESP8266 controlling it remotely.
