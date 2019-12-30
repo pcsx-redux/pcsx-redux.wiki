@@ -14,19 +14,42 @@ The second drawback is that while debugging is a powerful and useful tool, it us
 
 Substituting the ROM chips for an asynchronous SRAM would unlock the ability to debug these softwares.
 
-# Design
-The proposed PCB went through several iterations of the design, the latest one being version 3. The first 2 weren't functional for different reasons, and are then not discussed here.
+# Versions
+The proposed PCB went through several iterations of the design, the latest one being version 3. The first 2 weren't functional for different reasons, and are then not discussed here. Version 3.0 of the PCB had 5 pieces manufactured and fully populated. All 5 of these boards have been claimed and in use. Version 3.1 of the PCB had 10 pieces manufactured, and haven't been fully populated yet. They haven't been claimed yet.
 
-It is sporting a Xilinx XC95144XL-10TQG100C CPLD, a 2MB 55ns NOR flash chip, a 2MB SRAM chip, a 2MB flash socket, an FT2232H, and a CH375B, along with a few minor passive components such as LEDs, dip switches, momentary buttons, and debugging headers.
+## Changelog
+
+Version 3.0 had several mistakes on the silkscreen, that all have been corrected in version 3.1:
+- The 5v regulator for the USB plug is incorrectly labeled as L7805. It is an L1117.
+- The 10uF output capacitor of the 5v regulator is incorrectly polarized on the silkscreen.
+- The EMF diodes are incorrectly labeled with polarity. These aren't polarized components.
+- The GPIO pins numbers can no longer be read once the header is soldered.
+
+Version 3.0 of the PCB had the FT2232H port B data header pins inverted, causing transmission errors if using straight jumpers. See the JTAG section for more details.
+
+Version 3.1 of the PCB added the following features:
+- Longer solder leads for the TSOP48 memory chips.
+- Added two solderpoint jumpers, that can be used in verilog to indicate the presence of the memory chips being soldered. These pins are grounded in version 3.0
+- Removed the pullup resistors for the CPLD dip switches and momentary button. This means these signals are now "sticky". See "recovery mode" for more information.
+- Added through hole power headers, that can be used either on top or bottom of the PCB.
+- Added a diode near the power input, so the board can be powered on while plugged into a powered off PlayStation without damaging anything.
+
+Version 3.1b is currently the work in progress version of the pcb, and has the following changes:
+- Narrower solder pads for the various decoupling capacitors on the bottom layer, per jlcpcb feedback.
+
+# Design
+The board is sporting a Xilinx XC95144XL-10TQG100C CPLD, a 2MB 55ns NOR flash chip, a 2MB SRAM chip, a 2MB flash socket, an FT2232H, and a CH375B, along with a few minor passive components such as LEDs, dip switches, momentary buttons, and debugging headers.
+
+The PCB has been designed with oshpark and jlcpcb's capabilities in mind. The bottom layer contains the most complex parts to solder, and are all featured in jlcpcb's catalog. The top layer only contains 603 smd components, or easier components to solder manually. The flash and sram however are typically out of stock for jlcpcb, and they won't replenish them when asked. In all cases, these two components are technically optional, as long as the flash socket is populated. In all cases, version 3.1 of the PCB features longer solder leads for these components, making it easier to populate manually.
 
 ## CPLD
 The CPLD is connected on the Data bus of the PIO, and is the only component on the PCB connected to it. It thus acts as a latch for the rest of the components on the board. It has another Data bus that connects on all the chips on the board.
 
-It also is the sole owner of the `!CS0`, `!CS2`, `!IN10`, `SBEN`, `DACK`, `DREQ`, and `A20` lines. The idea behind the `A20` hook is to enable creating two pages in all of the memory chips on the board, so that one can split each in two, for mirroring the BIOS and the debugged ROM chip. The `SBEN` line is connected to pin 5 of the PIO port, in order to manipulate a [Switch Board](https://github.com/grumpycoders/pcsx-redux/wiki/Switch-Board) that can enable the hook of the `!CS2` line on pin 39 of the PIO port. In case the Switch Board isn't installed, a 200ohm resistor is placed in line, so that a misfiring of the `SBEN` line wouldn't draw more than a few dozen milliamps, as this line is otherwise tied to ground.
+It also is the sole owner of the `!CS0`, `!CS2`, `!IN10`, `SBEN`, `DACK`, `DREQ`, `!WR2` and `A20` lines. The idea behind the `A20` hook is to enable creating two pages in all of the memory chips on the board, so that one can split each in two, for mirroring the BIOS and the debugged ROM chip. The `SBEN` line is connected to pin 5 of the PIO port, in order to manipulate a [Switch Board](https://github.com/grumpycoders/pcsx-redux/wiki/Switch-Board) that can enable the hook of the `!CS2` line on pin 39 of the PIO port. In case the Switch Board isn't installed, a 200ohm resistor is placed in line, so that a misfiring of the `SBEN` line wouldn't draw more than a few dozen milliamps, as this line is otherwise tied to ground.
 
 Each chip on the board have their `A20` and `!CS` lines hooked onto the CPLD. The FT2232H has its reset line and port A's `A0` line also tied to the CPLD. The CH375B has its interrupt line tied to the CPLD.
 
-The CPLD also listens on the `A22` to `A16` high address lines, the `A4` to `A0` low address lines, and the `!RD` and `!WR` lines, that are shared across all other chips on the board.
+The CPLD also listens on the `A22` to `A16` high address lines, the `A4` to `A0` low address lines, and the `!RD` and `!WR` lines, that are shared across all other relevant chips on the board.
 
 It has a hookup to the `!RESET` line, which is technically a inout, as the CPLD might be able to trigger a hard reset of the PlayStation.
 
