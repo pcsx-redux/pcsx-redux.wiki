@@ -29,7 +29,7 @@ Version 3.0 of the PCB had the FT2232H port B data header pins inverted, causing
 
 Version 3.1 of the PCB added the following features:
 - Longer solder leads for the TSOP48 memory chips.
-- Added two solderpoint jumpers, that can be used in verilog to indicate the presence of the memory chips being soldered. These pins are grounded in version 3.0
+- Added two solderpoint jumpers, that can be used in verilog to indicate the presence of the memory chips being soldered. These pins are grounded in version 3.0.
 - Removed the pullup resistors for the CPLD dip switches and momentary button. This means these signals are now "sticky". See "recovery mode" for more information.
 - Added through hole power headers, that can be used either on top or bottom of the PCB.
 - Added a diode near the power input, so the board can be powered on while plugged into a powered off PlayStation without damaging anything.
@@ -40,7 +40,7 @@ Version 3.1b is currently the work in progress version of the pcb, and has the f
 # Design
 The board is sporting a Xilinx XC95144XL-10TQG100C CPLD, a 2MB 55ns NOR flash chip, a 2MB SRAM chip, a 2MB flash socket, an FT2232H, and a CH375B, along with a few minor passive components such as LEDs, dip switches, momentary buttons, and debugging headers.
 
-The PCB has been designed with oshpark and jlcpcb's capabilities in mind. The bottom layer contains the most complex parts to solder, and are all featured in jlcpcb's catalog. The top layer only contains 603 smd components, or easier components to solder manually. The flash and sram however are typically out of stock for jlcpcb, and they won't replenish them when asked. In all cases, these two components are technically optional, as long as the flash socket is populated. In all cases, version 3.1 of the PCB features longer solder leads for these components, making it easier to populate manually.
+The PCB has been designed with oshpark and jlcpcb's capabilities in mind. The bottom layer contains the most complex parts to solder, and are all featured in jlcpcb's catalog. The top layer only contains 603 smd components, or easier components to solder manually. The flash and sram however are typically out of stock for jlcpcb, and they won't replenish them when asked. In all cases, these two components are technically optional, as long as the flash socket is populated, and version 3.1 of the PCB features longer solder leads for these components, making it easier to populate manually.
 
 ## CPLD
 The CPLD is connected on the Data bus of the PIO, and is the only component on the PCB connected to it. It thus acts as a latch for the rest of the components on the board. It has another Data bus that connects on all the chips on the board.
