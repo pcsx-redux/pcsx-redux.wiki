@@ -24,5 +24,8 @@ The signification of each signal is better described in the [main PIO page](http
 
 The ground pin is always the one without a label, which means that on the picture above, the ground pin is always on the right side, except for the CLK signal, for which it sits on the left.
 
+# Logic Analyzer
+The [Digilent Digital Discovery USB logic analyzer](https://store.digilentinc.com/digital-discovery-portable-usb-logic-analyzer-and-digital-pattern-generator/) has been found to work well with this breakout board, with enough channels and memory to deal with most of the required debugging workload for this tool.
+
 # Caveats
 Although it shouldn't matter with the speed at which the PlayStation's CPU is operating, the reader is advised that no effort has been made to match length on the PCB traces, which could cause signal skewing.
