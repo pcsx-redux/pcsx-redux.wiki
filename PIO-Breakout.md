@@ -12,7 +12,7 @@ If the motherboard plug is removed to install one of the suggested plugs above, 
 [[images/PIO/breakout-cheat-cart.jpg]]
 
 It of course can still be fitted with replacement connectors to work on modern carts:
-[[images/PIO/breakout]]
+[[images/PIO/breakout.jpg]]
 [[images/PIO/breakout-plugged.jpg]]
 
 The silkscreen is describing the pinout on both sides of the board, allowing for a horizontal or vertical connection. The pin number of each pin is also drawn, although this could be hidden by the solder flux when the connector is populated.
