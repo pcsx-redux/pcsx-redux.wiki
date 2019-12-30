@@ -13,4 +13,25 @@ The Switch Board schematics are fairly straightfoward to understand:
 Thus, the [PIO Breakout board](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-Breakout) indicates pins 31 and 65 as `!CS5` and `!IN2` respectively.
 
 # PIODev board & Switch Board
-In order to replace the BIOS of the machine from the PIO port, a similar modification is required.
+In order to replace the BIOS of the machine from the PIO port, a similar modification is required. One would need to cut the BIOS' `!CS2` line in order to connect it to a Switch Board and to the PIO port. This means that the PIO line 39 is then becoming this `!CS2` signal.
+
+Here are some installation instructions for the PU-18 PCB. More research would be necessary to provide similar instructions for other versions, but to identify the `!CS2` line, it's on pin 22 of the 32 pins IC102 BIOS chip, and there's supposed to be an inline resistor between the rom chip and the CPU, intended to slow the signal down ever so slightly.
+
+Location of the CS2 line on the overall PU-18 motherboard:
+
+[[images/PIO/pu-18-cs2.jpg]]
+
+Zoomed into this location, with the cut to make and the solder points to the Switch Board:
+
+[[images/PIO/pu-18-cs2-zoom.jpg]]
+
+PIO lines to solder and cut:
+
+[[images/PIO/pio-switchboard.jpg]]
+
+Overall installation picture:
+
+[[images/PIO/switchboard-installed.jpg]]
+
+# Dual Switch Board
+With the installation above, it becomes technically impossible to hook both into the bios, and still be able to use the PSIO cart. The solution to this conundrum however can be simply to install two Switch Board, and a SPDT switch to flip the EN line between the two. Since the Switch Board has a pulldown on its EN pin, only one of them will be active at a single time.
