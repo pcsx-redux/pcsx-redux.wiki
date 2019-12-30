@@ -22,7 +22,7 @@ The silkscreen is describing the pinout on both sides of the board, allowing for
 # Pinout
 The signification of each signal is better described in the [main PIO page](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-port). Each connector is paired with a ground, and both layers of the PCB are flooded with ground planes.
 
-The ground pin is always the one without a label, which means that on the picture above, the ground pin is always on the right side, except for the CLK signal, for which it sits on the right.
+The ground pin is always the one without a label, which means that on the picture above, the ground pin is always on the right side, except for the CLK signal, for which it sits on the left.
 
 # Caveats
 Although it shouldn't matter with the speed at which the PlayStation's CPU is operating, the reader is advised that no effort has been made to match length on the PCB traces, which could cause signal skewing.
