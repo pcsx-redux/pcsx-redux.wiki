@@ -1,4 +1,4 @@
-# Odd parts and replacements.
+# Odd parts and replacements
 While most of the parts on the boards are quite off the shelve and easy to procure, there's a few things that need special attention.
 
 ## Debugging headers
@@ -10,10 +10,10 @@ This is the only part that seems to only be sourceable through [eBay and others]
 ## The PIO plug
 It is virtually impossible to source the port as is. There is a page dedicated to [talk about replacing it](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-port-replacement). Other alternatives might include vampirizing the plug from an older cheat cart, such as the [MP3Station](https://www.amazon.com/mentalKase%C2%AE-MP3Station-Player-Gameshark-Enhancer-PlayStation/dp/B0147WIIKA/ref=cm_cr_arp_d_product_top?ie=UTF8). Also, the last known active manufacturer for PlayStation carts is [cybdyn](https://cybdyn-systems.com.au/) with their [PSIO](https://ps-io.com/) cart. They might be keen on parting with a few pieces if asked nicely.
 
-# JLCPCB aftercare.
+# JLCPCB aftercare
 When building a [PIO Dev Board](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board), while ordering on jlcpcb, the top layer will not be populated. Here are instructions to populate it.
 
-There are 14 bypass capacitors to install. All of them are 603 capacitors, and you can use any generic 25V or 50V 0.1uF capacitor for them. They are all marked with "BP".
+There are 14 bypass capacitors to install. All of them are 603 capacitors, and you can use any generic 25V or 50V 0.1uF capacitor for them. They are all marked with "BP" or "BYPASS".
 
 Overall view of the top layer of the PCB:
 
