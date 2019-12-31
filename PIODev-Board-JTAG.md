@@ -8,7 +8,7 @@ In order to use the FT2232H's JTAG programming capabilities, one needs to instal
 
 [[images/PIO-Dev/jtag-jumpers.png]]
 
-Note that power still need to be applied to the board for the jtag, but one could use the 3.3v header of the jtag header in order to do so. Owners of the 3.0 board be advised that since there is no diode on the power line, this could damage the PlayStation motherboard if plugged in. The safest bet is to always power the board through the PlayStation properly.
+Note that power still need to be applied to the board while programming the CPLD through jtag, but one could use the 3.3v header of the jtag header in order to do so. Owners of the 3.0 board be advised that since there is no diode on the power line, this could damage the PlayStation motherboard if plugged in. The safest bet is to always power the board through the PlayStation properly.
 
 To use the port A as a data line for the PlayStation CPU, one needs to put 4 jumpers on the top row, like so:
 
