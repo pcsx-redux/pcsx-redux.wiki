@@ -25,6 +25,8 @@ In case jlcpcb is unable to populate the memory chips, you can order [this SRAM]
 
 There is a [dedicated page](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-Populating-&-odd-parts) to explain how to populate the top portion of the board.
 
+[[images/PIO-Dev/overall.png]]
+
 ## Changelog
 
 Version 3.0 had several mistakes on the silkscreen, that all have been corrected in version 3.1:
