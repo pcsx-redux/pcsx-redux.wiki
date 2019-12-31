@@ -2,7 +2,7 @@ The FT2232H's port A can be either used for data communication with the PSX CPU,
 
 [[images/PIO-Dev/jtag.png]]
 
-Note that the bottom row corresponds to a typical Xilinx JTAG programming header, but be advise that the 3.3v header is technically an input, not an output. The board will need to be powered on another way. On version 3.0 of the board, the only way to do so is to power it through the PlayStation. On version 3.1, one could use the extra power headers near the PIO plug.
+Note that the bottom row corresponds to a typical compact Xilinx JTAG programming header, but be advise that the 3.3v header is technically an input, not an output. The board will need to be powered on another way. On version 3.0 of the board, the only way to do so is to power it through the PlayStation. On version 3.1, one could use the extra power headers near the PIO plug.
 
 In order to use the FT2232H's JTAG programming capabilities, one needs to install 4 jumpers on the low portion of this header, like so:
 
