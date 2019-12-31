@@ -23,8 +23,7 @@ The latest version of the PCB EagleCad files and Gerber files can be found [here
 
 Version 3.0 had several mistakes on the silkscreen, that all have been corrected in version 3.1:
 - The 5v regulator for the USB plug is incorrectly labeled as L7805. It is an L1117.
-- The 10uF output capacitor of the 5v regulator is incorrectly polarized on the silkscreen.
-- The EMF diodes are incorrectly labeled with polarity. These aren't polarized components.
+- The 22uF output capacitor of the 5v regulator is incorrectly polarized on the silkscreen.
 - The GPIO pins numbers can no longer be read once the header is soldered.
 
 Version 3.0 of the PCB had the FT2232H port B data header pins inverted, causing transmission errors if using straight jumpers. See the JTAG section for more details.
