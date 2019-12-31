@@ -23,7 +23,7 @@ The 12Mhz oscillator and its bypass capacitor go here:
 
 [[images/PIO-Dev/clock.png]]
 
-There are 12 bypass capacitor right on top of the FT2232H. There also 3 ferrite beads, marked with "FB", and 2 ESD diodes, placed vertically on this picture. Note that the silkscreen is indicating polarity for the ESD diodes, but these components aren't actually polarized. This is to help with installing the diodes. And finally, there is one 4.7uF tentalum polarized capacitor for the FT2232H's built in vcore regulator.
+There are 12 bypass capacitor right on top of the FT2232H. There also 3 ferrite beads, marked with "FB", and 2 ESD diodes, placed vertically on this picture. Note that the silkscreen is indicating polarity for the ESD diodes, but these components aren't actually polarized. This is to help with installing the diodes, to indicate the left/right positioning. And finally, there is one 4.7uF tentalum polarized capacitor for the FT2232H's built in vcore regulator.
 
 [[images/PIO-Dev/ft2232h-top.png]]
 
@@ -31,6 +31,6 @@ Here is the location for the 5v regulator, with its 10uF input tentalum polarize
 
 [[images/PIO-Dev/regulator.png]]
 
-And near the PIO plug, there is a SOD-123 schottky diode and a 10uF tentalum polarized capacitor on the 3.3v power line.
+And near the PIO plug, there is a SOD-123 schottky diode and a 10uF tentalum polarized capacitor on the 3.3v power line. The diode is polarized the same way as the capacitor.
 
 [[images/PIO-Dev/power-in.png]]
