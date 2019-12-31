@@ -64,7 +64,7 @@ A 12Mhz clock is present on the PCB, in order to drive the FT2232H and the CH375
 
 And finally, there are 10 GPIO pins connected to the CPLD and exposed on the top of the PCB, for debugging purposes.
 
-# FT2232H
+## FT2232H
 The [FT2232H](https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232H.pdf) is a powerful and versatile USB chip, which happens to have a "CPU-style FIFO" mode, that's exactly what the PlayStation bus is. It features two ports, named A and B, and both have been connected to the CPLD data bus, directly or indirectly. Each of these ports can be individually driven off a computer using the [FTDI D2XX](https://www.ftdichip.com/Drivers/D2XX.htm) drivers, and very little code.
 
 Each port can also act as a JTAG programmer, using the [xc3sprog](http://xc3sprog.sourceforge.net/hardware.php) software. The CPLD's jtag is indirectly connected to the FT2232H's port A, thus making it possible to reprogram the CPLD through the FT2232H. The way this is currently set up means it's possible to use xc3sprog using the "bbv2" cable. See below the JTAG section for more details on this feature.
@@ -76,5 +76,5 @@ The PCB design is closely following the one from the [FT2232H mini module](https
 
 Initial testing show that bidirectional communication is indeed possible through this chip, albeit with some jitters, which would require more investigations.
 
-# CH375B
+## CH375B
 The [CH375B](https://www.itead.cc/wiki/CH375B_USB_Bus_General_Interface_Module) chip is supposedly a USB OTG chip, allowing older CPUs to use USB mass storage devices, as well as providing communication to a host. At the time of writing this page, testing of this chip has been unsuccessful so far.
