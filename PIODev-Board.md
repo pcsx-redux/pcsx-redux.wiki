@@ -23,7 +23,7 @@ If ordering the pcb through jlcpcb, you will want to populate the bottom layer u
 
 In case jlcpcb is unable to populate the memory chips, you can order [this SRAM](https://www.digikey.com/product-detail/en/cypress-semiconductor-corp/CY62167G30-45ZXIT/2015-CY62167G30-45ZXITCT-ND/9954536), and [this Flash](https://www.digikey.com/product-detail/en/cypress-semiconductor-corp/S29AL016J55TFIR20/428-4188-ND/3862786).
 
-There is a [dedicated page](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-Populating) to explain how to populate the top portion of the board.
+There is a [dedicated page](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-Populating-&-odd-parts) to explain how to populate the top portion of the board.
 
 ## Changelog
 
