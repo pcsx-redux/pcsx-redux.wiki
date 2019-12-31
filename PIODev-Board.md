@@ -32,7 +32,7 @@ Version 3.0 had several mistakes on the silkscreen, that all have been corrected
 - The 22uF output capacitor of the 5v regulator is incorrectly polarized on the silkscreen.
 - The GPIO pins numbers can no longer be read once the header is soldered.
 
-Version 3.0 of the PCB had the FT2232H port B data header pins inverted, causing transmission errors if using straight jumpers. See the JTAG section for more details.
+Version 3.0 of the PCB had the FT2232H port B data header pins inverted, causing transmission errors if using straight jumpers. See the [JTAG page](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-JTAG) for more details.
 
 Version 3.1 of the PCB added the following features:
 - Longer solder leads for the TSOP48 memory chips.
@@ -78,3 +78,6 @@ Initial testing show that bidirectional communication is indeed possible through
 
 ## CH375B
 The [CH375B](https://www.itead.cc/wiki/CH375B_USB_Bus_General_Interface_Module) chip is supposedly a USB OTG chip, allowing older CPUs to use USB mass storage devices, as well as providing communication to a host. At the time of writing this page, testing of this chip has been unsuccessful so far.
+
+
+
