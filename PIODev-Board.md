@@ -17,6 +17,8 @@ Substituting the ROM chips for an asynchronous SRAM would unlock the ability to 
 # Versions
 The proposed PCB went through several iterations of the design, the latest one being version 3. The first 2 weren't functional for different reasons, and are then not discussed here. Version 3.0 of the PCB had 5 pieces manufactured and fully populated. All 5 of these boards have been claimed and in use. Version 3.1 of the PCB had 10 pieces manufactured, and haven't been fully populated yet. They haven't been claimed yet.
 
+The latest version of the PCB EagleCad files and Gerber files can be found [here, in the repository](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PIO-Dev/PCB).
+
 ## Changelog
 
 Version 3.0 had several mistakes on the silkscreen, that all have been corrected in version 3.1:
@@ -61,3 +63,13 @@ And finally, there are 10 GPIO pins connected to the CPLD and exposed on the top
 The [FT2232H](https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232H.pdf) is a powerful and versatile USB chip, which happens to have a "CPU-style FIFO" mode, that's exactly what the PlayStation bus is. It features two ports, named A and B, and both have been connected to the CPLD data bus, directly or indirectly. Each of these ports can be individually driven off a computer using the [FTDI D2XX](https://www.ftdichip.com/Drivers/D2XX.htm) drivers, and very little code.
 
 Each port can also act as a JTAG programmer, using the [xc3sprog](http://xc3sprog.sourceforge.net/hardware.php) software. The CPLD's jtag is indirectly connected to the FT2232H's port A, thus making it possible to reprogram the CPLD through the FT2232H. The way this is currently set up means it's possible to use xc3sprog using the "bbv2" cable. See below the JTAG section for more details on this feature.
+
+The PCB design is closely following the one from the [FT2232H mini module](https://www.ftdichip.com/Support/Documents/DataSheets/Modules/DS_FT2232H_Mini_Module.pdf), and has an eeprom that needs to be programmed to change the default settings to:
+- self powered mode
+- CPU fifo for both ports
+- D2XX mode for both ports
+
+Initial testing show that bidirectional communication is indeed possible through this chip, albeit with some jitters, which would require more investigations.
+
+# CH375B
+The [CH375B](https://www.itead.cc/wiki/CH375B_USB_Bus_General_Interface_Module) chip is supposedly a USB OTG chip, allowing older CPUs to use USB mass storage devices, as well as providing communication to a host. At the time of writing this page, testing of this chip has been unsuccessful so far.
