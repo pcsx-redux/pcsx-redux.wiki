@@ -46,6 +46,7 @@ Version 3.1 of the PCB added the following features:
 - Added through hole power headers, that can be used either on top or bottom of the PCB.
 - Added a diode near the power input, so the board can be powered on while plugged into a powered off PlayStation without damaging anything.
 - Added plated holes for the USB-A plug, for better assembly strength.
+- Following Xilinx's suggestions, added a few 4.7kΩ pullup resistors on the jtag lines.
 
 Version 3.1b is currently the work in progress version of the PCB, and has the following changes:
 - Narrower solder pads for the various decoupling capacitors on the bottom layer, per jlcpcb feedback.
