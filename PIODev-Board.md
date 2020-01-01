@@ -17,7 +17,7 @@ Substituting the ROM chips for an asynchronous SRAM would unlock the ability to 
 # Versions
 The proposed PCB went through several iterations of the design, the latest one being version 3. The first 2 weren't functional for different reasons, and are then not discussed here. Version 3.0 of the PCB had 5 pieces manufactured and fully populated. All 5 of these boards have been claimed and in use. Version 3.1 of the PCB had 10 pieces manufactured, and haven't been fully populated yet. They haven't been claimed yet.
 
-The latest version of the PCB EagleCad files, BoM, assembly, and Gerber files can be found [here, in the repository](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PIO-Dev/PCB).
+The latest version of the PCB EagleCad files, BoM, assembly, and Gerber files can be found [here, in the repository](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PIO-Dev/PCB). Note that the BoM contains everything except typical 2.54mm through hole headers.
 
 If ordering the pcb through jlcpcb, you will want to populate the bottom layer using them, and then populate the rest manually using this [digikey cart](https://www.digikey.com/short/zcpwjd).
 
