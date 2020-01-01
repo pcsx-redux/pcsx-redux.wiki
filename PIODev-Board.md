@@ -70,7 +70,7 @@ And finally, there are 10 GPIO pins connected to the CPLD and exposed on the top
 ## FT2232H
 The [FT2232H](https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232H.pdf) is a powerful and versatile USB chip, which happens to have a "CPU-style FIFO" mode, that's exactly what the PlayStation bus is. It features two ports, named A and B, and both have been connected to the CPLD data bus, directly or indirectly. Each of these ports can be individually driven off a computer using the [FTDI D2XX](https://www.ftdichip.com/Drivers/D2XX.htm) drivers, and very little code.
 
-Each port can also act as a JTAG programmer, using the [xc3sprog](http://xc3sprog.sourceforge.net/hardware.php) software. The CPLD's jtag is indirectly connected to the FT2232H's port A, thus making it possible to reprogram the CPLD through the FT2232H. The way this is currently set up means it's possible to use xc3sprog using the "bbv2" cable. See below the JTAG section for more details on this feature.
+Each port can also act as a JTAG programmer, using the [xc3sprog](http://xc3sprog.sourceforge.net/hardware.php) software. The CPLD's jtag is indirectly connected to the FT2232H's port A, thus making it possible to reprogram the CPLD through the FT2232H. The way this is currently set up means it's possible to use xc3sprog using the "bbv2" cable. See [JTAG page](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-JTAG) for more details on this feature.
 
 The PCB design is closely following the one from the [FT2232H mini module](https://www.ftdichip.com/Support/Documents/DataSheets/Modules/DS_FT2232H_Mini_Module.pdf), and has an eeprom that needs to be programmed to change the default settings to:
 - self powered mode
