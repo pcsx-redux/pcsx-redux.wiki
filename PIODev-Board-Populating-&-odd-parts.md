@@ -19,7 +19,7 @@ Overall view of the top layer of the PCB:
 
 [[images/PIO-Dev/overall.png]]
 
-The 12Mhz oscillator and its bypass capacitor go here:
+The 12Mhz oscillator and its bypass capacitor go here. This also the location of the two pcb jumpers:
 
 [[images/PIO-Dev/clock.png]]
 
@@ -34,3 +34,12 @@ Here is the location for the 5v regulator, with its 10uF input tentalum polarize
 And near the PIO plug, there is a SOD-123 schottky diode and a 10uF tentalum polarized capacitor on the 3.3v power line. The diode is polarized the same way as the capacitor.
 
 [[images/PIO-Dev/power-in.png]]
+
+Overall view of the bottom side of the PCB:
+[[images/PIO-Dev/overall-back.png]]
+
+Hopefully, the bottom side would've been populated. If missing, here is where to solder the memory chips:
+[[images/PIO-Dev/memories.png]]
+
+Also, the CPLD's dip switches will most likely not have been soldered, and go here:
+[[images/PIO-Dev/dip-switches.png]]
