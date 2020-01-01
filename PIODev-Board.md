@@ -14,6 +14,8 @@ The second drawback is that while debugging is a powerful and useful tool, it us
 
 Substituting the ROM chips for an asynchronous SRAM would unlock the ability to debug these softwares.
 
+And finally, this is old hardware, that didn't necessarily age very well, and might prove challenging to source. Some of the carts might also be of poor quality, and wouldn't function very well.
+
 # Versions
 The proposed PCB went through several iterations of the design, the latest one being version 3. The first 2 weren't functional for different reasons, and are then not discussed here. Version 3.0 of the PCB had 5 pieces manufactured and fully populated. All 5 of these boards have been claimed and in use. Version 3.1 of the PCB had 10 pieces manufactured, and haven't been fully populated yet. They haven't been claimed yet.
 
