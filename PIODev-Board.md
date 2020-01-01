@@ -19,7 +19,7 @@ The proposed PCB went through several iterations of the design, the latest one b
 
 The latest version of the PCB EagleCad files, BoM, assembly, and Gerber files can be found [here, in the repository](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PIO-Dev/PCB).
 
-If ordering the pcb through jlcpcb, you will want to populate the bottom layer using them, and then populate the rest using [digikey cart](https://www.digikey.com/short/zcpwjd).
+If ordering the pcb through jlcpcb, you will want to populate the bottom layer using them, and then populate the rest manually using this [digikey cart](https://www.digikey.com/short/zcpwjd).
 
 In case jlcpcb is unable to populate the memory chips, you can order [this SRAM](https://www.digikey.com/product-detail/en/cypress-semiconductor-corp/CY62167G30-45ZXIT/2015-CY62167G30-45ZXITCT-ND/9954536), and [this Flash](https://www.digikey.com/product-detail/en/cypress-semiconductor-corp/S29AL016J55TFIR20/428-4188-ND/3862786).
 
