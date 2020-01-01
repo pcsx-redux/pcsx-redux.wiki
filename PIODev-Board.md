@@ -91,3 +91,8 @@ These are technically solely for the usage of the PlayStation CPU.
 
 ## Direct switches, jumpers and buttons
 There are two dip switches, two pcb jumpers, and one momentary button connected to the CPLD. As of now, none of them are used by the Verilog code, but they could be used to configure things like the presence of the [Switch Board](https://github.com/grumpycoders/pcsx-redux/wiki/Switch-Board) to indicate the PIO Dev Board needs to override the BIOS, to warn the CPLD of the presence (or absence) of some memory chips on the board, or to enter [recovery mode](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-Recovery-Mode).
+
+## Debug headers
+There are 16 headers on the top of the board, which are tied to the inner data bus. 8 of them are ground, to use with a typical logic analyzer which would require a ground pin for each data pin.
+
+There are 10 headers at the bottom of the board. These may only be populated if the cart isn't plugged vertically directly at the back of the PlayStation, as they would otherwise interfere. They are 10 GPIOs connected to the CPLD. Their meaning is whatever the Verilog code makes them to be, which can be useful when debugging the Verilog code.
