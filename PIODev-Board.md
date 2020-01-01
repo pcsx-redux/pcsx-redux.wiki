@@ -88,3 +88,6 @@ The [CH375B](https://www.itead.cc/wiki/CH375B_USB_Bus_General_Interface_Module) 
 There are two octal latches tied to the inner data bus. One takes the data bus as an input and has 8 LEDs as an output, the other one takes 8 DIP switches as an input and outputs them into the data bus. The LEDs are sunk into the latch, so a logic 0 into the latch will activate the corresponding LED. The DIP switches are connecting to ground, with pull up resistors. An "on" DIP switch will be read as a logical 0 in the corresponding latch.
 
 These are technically solely for the usage of the PlayStation CPU.
+
+## Direct switches, jumpers and buttons
+There are two dip switches, two pcb jumpers, and one momentary button connected to the CPLD. As of now, none of them are used by the Verilog code, but they could be used to configure things like the presence of the [Switch Board](https://github.com/grumpycoders/pcsx-redux/wiki/Switch-Board) to indicate the PIO Dev Board needs to override the BIOS, to warn the CPLD of the presence (or absence) of some memory chips on the board, or to enter [recovery mode](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-Recovery-Mode).
