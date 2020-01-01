@@ -84,5 +84,7 @@ An important detail is that the FT2232H circuitry is self-powered, meaning it ne
 ## CH375B
 The [CH375B](https://www.itead.cc/wiki/CH375B_USB_Bus_General_Interface_Module) chip is supposedly a USB OTG chip, allowing older CPUs to use USB mass storage devices, as well as providing communication to a host. At the time of writing this page, testing of this chip has been unsuccessful so far.
 
+## DIP Switches and LEDs
+There are two octal latches tied to the inner data bus. One takes the data bus as an input and has 8 LEDs as an output, the other one takes 8 DIP switches as an input and outputs them into the data bus. The LEDs are sunk into the latch, so a logic 0 into the latch will activate the corresponding LED. The DIP switches are connecting to ground, with pull up resistors. An "on" DIP switch will be read as a logical 0 in the corresponding latch.
 
-
+These are technically solely for the usage of the PlayStation CPU.
