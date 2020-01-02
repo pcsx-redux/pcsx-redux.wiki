@@ -56,6 +56,8 @@ The board is sporting a Xilinx XC95144XL-10TQG100C CPLD, a 2MB 55ns NOR flash ch
 
 The PCB has been designed with oshpark and jlcpcb's capabilities in mind. The bottom layer contains the most complex parts to solder, and are all featured in jlcpcb's catalog. The top layer only contains 603 smd components, or easier components to solder manually. The flash and sram however are typically out of stock for jlcpcb, and they won't replenish them when asked. In all cases, these two components are technically optional, as long as the flash socket is populated, and version 3.1 of the PCB features longer solder leads for these components, making it easier to populate manually.
 
+See the [memory map page](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board-Memory-Mapping) for more information about the CPLD Verilog code, and how to access the devices from the PlayStation's memory.
+
 ## CPLD
 The CPLD is connected on the Data bus of the PIO, and is the only component on the PCB connected to it. It thus acts as a latch for the rest of the components on the board. It has another Data bus that connects on all the chips on the board.
 
