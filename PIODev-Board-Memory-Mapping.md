@@ -24,3 +24,17 @@ The [current verilog code](https://github.com/grumpycoders/pcsx-redux/tree/maste
 - `0x1f600005`: CH375B's control register; see the [CH375B's datasheet](https://www.itead.cc/wiki/CH375B_USB_Bus_General_Interface_Module) for more information
 - `0x1f600006`: LEDs and dip switches. A read will return the inverted value of the switches that are toggled on or off. A write will light up the corresponding LEDs.
 - `0x1f600007`: configuration bits. Currently unused, and acts as an 8-bits register.
+
+# Future work
+## More flexible memory mapping
+The most essential feature for this board is to be able to swap the ROM chips for the SRAM. This would mean something along these lines:
+
+```c
+memcpy(BIOSBaseAddress, PIODevBoardSRAM, 512 * 1024);
+*PIODevBoardConfigurationBits |= PIODevBoardConfiguration_MAP_SRAM_TO_BIOS;
+```
+
+This will require more flexibility in the various booleans that the verilog currently has to activate the various chips and their two pages.
+
+## GameShark / Pro Action Replay emulation
+Since the CPLD has the same sort of address lines hooked to it as the PLA from the GameShark or the PAR carts, it should be possible to emulate in verilog the behavior of these devices with regards to the dip switch, and the communication port, redirecting the former to one of the 10 dip switches on board, and the latter to one of the ports of the FT2232H.
