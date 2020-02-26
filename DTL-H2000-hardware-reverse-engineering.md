@@ -1,6 +1,8 @@
+# 100 pins bridge
+
 On the DTL-H2000, the SBUS of the PlayStation has several buffers and level translators, unlike the retail hardware. Tracing through it is therefore a bit more difficult.
 
-The most important piece of information however is probably the pinout of the 100 pins bridge over the two cards. Note that most of these signals won't go directly to their respective devices, but instead will go over level translators. These will be noted in the table below.
+The most important piece of information however is probably the pinout of the 100 pins bridge over the two cards. It contains all of the SBUS signals, and more. Note that most of these signals won't go directly to their respective devices, but instead will go over level translators and buffers. The buffers will usually force the signal direction in a certain way only, and this will be described when applicable in the table below.
 
 | signal   | CPU tr pin | translator | br tr pin | br pin | br tr pin | translator | PIO tr pin |
 |----------|------------|------------|-----------|--------|-----------|------------|------------|
