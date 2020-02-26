@@ -70,7 +70,7 @@ The most important piece of information however is probably the pinout of the 10
 |          |            |            |           |   64   |           |            |            |
 |          |            |            |           |   65   |           |            |            |
 |          |            |            |           |   66   |           |            |            |
-| !RESET   |  11 (2Y3)  |  U65       |  38 (2A3) | <--67--|  8 (2Y1)  |   U737     |  41 (2A1)  |
+|!RESET|11 (2Y3)|[U65](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u65)|38 (2A3)|<--67--|8 (2Y1)|[U737](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u737)|41 (2A1)|
 |          |            |            |           |   68   |           |            |            |
 | GND      |            |            |           |   69   |           |            |            |
 |          |            |            |           |   70   |           |            |            |
