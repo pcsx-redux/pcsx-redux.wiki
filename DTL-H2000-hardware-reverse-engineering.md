@@ -44,7 +44,7 @@ The most important piece of information however is probably the pinout of the 10
 |          |            |            |           |   36   |           |            |            |
 |          |            |            |           |   37   |           |            |            |
 |          |            |            |           |   38   |           |            |            |
-|          |            |            |           |   39   |           |            |            |
+| D11      |            |            |           |   39   |   p41     |  U732      |  p8        |
 | GND      |            |            |           |   40   |           |            |            |
 |          |            |            |           |   41   |           |            |            |
 |          |            |            |           |   42   |           |            |            |
@@ -56,7 +56,7 @@ The most important piece of information however is probably the pinout of the 10
 |          |            |            |           |   48   |           |            |            |
 |          |            |            |           |   49   |           |            |            |
 | GND      |            |            |           |   50   |           |            |            |
-|          |            |            |           |   51   |           |            |            |
+| D3       |            |            |           |   51   |  p30      |   U732     | p19        |
 |          |            |            |           |   52   |           |            |            |
 |          |            |            |           |   53   |           |            |            |
 |          |            |            |           |   54   |           |            |            |
