@@ -39,7 +39,7 @@ The most important piece of information however is probably the pinout of the 10
 | A3       |            |            |           |   31   |           |            |            |
 | A2       |            |            |           |   32   |           |            |            |
 | A1       |            |            |           |   33   |           |            |            |
-| A0       |            |            |           |   34   |           |            |            |
+| A0       |            |            |           |   34   ||[U65](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u65)|13|
 |          |            |            |           |   35   |           |            |            |
 | D15      |            |            |           |   36   |47 (1A1)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|2 (1B1)|
 | D14      |            |            |           |   37   |46 (1A2)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|3 (1B2)|
