@@ -41,25 +41,25 @@ The most important piece of information however is probably the pinout of the 10
 |          |            |            |           |   33   |           |            |            |
 |          |            |            |           |   34   |           |            |            |
 |          |            |            |           |   35   |           |            |            |
-| D15      |            |            |           |   36   |   p47     |   U732     |   p2       |
-| D14      |            |            |           |   37   |   p46     |   U732     |   p3       |
-| D13      |            |            |           |   38   |   p44     |   U732     |   p5       |
-| D12      |            |            |           |   39   |   p43     |   U732     |   p6       |
+| D15      |            |            |           |   36   |   p47     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p2       |
+| D14      |            |            |           |   37   |   p46     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p3       |
+| D13      |            |            |           |   38   |   p44     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p5       |
+| D12      |            |            |           |   39   |   p43     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p6       |
 | GND      |            |            |           |   40   |           |            |            |
-| D11      |            |            |           |   41   |   p41     |   U732     |   p8       |
-| D10      |            |            |           |   42   |   p40     |   U732     |   p9       |
-| D9       |            |            |           |   43   |   p38     |   U732     |   p11      |
-| D8       |            |            |           |   44   |   p37     |   U732     |   p12      |
+| D11      |            |            |           |   41   |   p41     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p8       |
+| D10      |            |            |           |   42   |   p40     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p9       |
+| D9       |            |            |           |   43   |   p38     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p11      |
+| D8       |            |            |           |   44   |   p37     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p12      |
 | GND      |            |            |           |   45   |           |            |            |
-| D7       |            |            |           |   46   |   p36     |   U732     |   p13      |
-| D6       |            |            |           |   47   |   p35     |   U732     |   p14      |
-| D5       |            |            |           |   48   |   p33     |   U732     |   p16      |
-| D4       |            |            |           |   49   |   p32     |   U732     |   p17      |
+| D7       |            |            |           |   46   |   p36     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p13      |
+| D6       |            |            |           |   47   |   p35     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p14      |
+| D5       |            |            |           |   48   |   p33     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p16      |
+| D4       |            |            |           |   49   |   p32     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p17      |
 | GND      |            |            |           |   50   |           |            |            |
-| D3       |            |            |           |   51   |   p30     |   U732     |   p19      |
-| D2       |            |            |           |   52   |   p29     |   U732     |   p20      |
-| D1       |            |            |           |   53   |   p27     |   U732     |   p22      |
-| D0       |            |            |           |   54   |   p26     |   U732     |   p23      |
+| D3       |            |            |           |   51   |   p30     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p19      |
+| D2       |            |            |           |   52   |   p29     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p20      |
+| D1       |            |            |           |   53   |   p27     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p22      |
+| D0       |            |            |           |   54   |   p26     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p23      |
 | GND      |            |            |           |   55   |           |            |            |
 |          |            |            |           |   56   |           |            |            |
 |          |            |            |           |   57   |           |            |            |
