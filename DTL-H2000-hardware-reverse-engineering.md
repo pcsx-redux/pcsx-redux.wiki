@@ -41,25 +41,25 @@ The most important piece of information however is probably the pinout of the 10
 |          |            |            |           |   33   |           |            |            |
 |          |            |            |           |   34   |           |            |            |
 |          |            |            |           |   35   |           |            |            |
-| D15      |            |            |           |   36   |   p47     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p2       |
-| D14      |            |            |           |   37   |   p46     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p3       |
-| D13      |            |            |           |   38   |   p44     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p5       |
-| D12      |            |            |           |   39   |   p43     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p6       |
+| D15      |            |            |           |   36   |47 (1A1)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|2 (1B1)|
+| D14      |            |            |           |   37   |46 (1A2)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|3 (1B2)|
+| D13      |            |            |           |   38   |44 (1A3)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|5 (1B3)|
+| D12      |            |            |           |   39   |43 (1A4)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|6 (1B4)|
 | GND      |            |            |           |   40   |           |            |            |
-| D11      |            |            |           |   41   |   p41     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p8       |
-| D10      |            |            |           |   42   |   p40     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p9       |
-| D9       |            |            |           |   43   |   p38     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p11      |
-| D8       |            |            |           |   44   |   p37     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p12      |
+| D11      |            |            |           |   41   |41 (1A5)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|8 (1B5)|
+| D10      |            |            |           |   42   |40 (1A6)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|9 (1B6)|
+| D9       |            |            |           |   43   |38 (1A7)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|11 (1B7)|
+| D8       |            |            |           |   44   |37 (1A8)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|12 (1B8)|
 | GND      |            |            |           |   45   |           |            |            |
-| D7       |            |            |           |   46   |   p36     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p13      |
-| D6       |            |            |           |   47   |   p35     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p14      |
-| D5       |            |            |           |   48   |   p33     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p16      |
-| D4       |            |            |           |   49   |   p32     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p17      |
+| D7       |            |            |           |   46   |36 (2A1)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|13 (2B1)|
+| D6       |            |            |           |   47   |35 (2A2)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|14 (2B2)|
+| D5       |            |            |           |   48   |33 (2A3)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|16 (2B3)|
+| D4       |            |            |           |   49   |32 (2A4)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|17 (2B4)|
 | GND      |            |            |           |   50   |           |            |            |
-| D3       |            |            |           |   51   |   p30     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p19      |
-| D2       |            |            |           |   52   |   p29     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p20      |
-| D1       |            |            |           |   53   |   p27     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p22      |
-| D0       |            |            |           |   54   |   p26     |[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|   p23      |
+| D3       |            |            |           |   51   |30 (2A5)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|19 (2B5)|
+| D2       |            |            |           |   52   |29 (2A6)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|20 (2B6)|
+| D1       |            |            |           |   53   |27 (2A7)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|22 (2B7)|
+| D0       |            |            |           |   54   |26 (2A8)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|23 (2B8)|
 | GND      |            |            |           |   55   |           |            |            |
 |          |            |            |           |   56   |           |            |            |
 |          |            |            |           |   57   |           |            |            |
