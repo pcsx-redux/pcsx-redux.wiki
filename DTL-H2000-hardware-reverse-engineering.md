@@ -60,6 +60,7 @@ The most important piece of information however is probably the pinout of the 10
 | D2       |            |            |           |   52   |29 (2A6)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|20 (2B6)|
 | D1       |            |            |           |   53   |27 (2A7)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|22 (2B7)|
 | D0       |            |            |           |   54   |26 (2A8)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732)|23 (2B8)|
+|          |            |            |           |        |47|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64)|2|
 | GND      |            |            |           |   55   |           |            |            |
 |          |            |            |           |   56   |           |            |            |
 |          |            |            |           |   57   |           |            |            |
