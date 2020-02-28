@@ -42,25 +42,40 @@ The most important piece of information however is probably the pinout of the 10
 | A0       |            |            |           |   34   |36 (3A1)|[U65](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u65-pio)|13 (3Y1)|
 |          |            |            |           |   35   |           |            |            |
 | D15      |            |            |           |   36   |47 (1A1)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|2 (1B1)|
+|          |            |            |           |        |26 (2A8)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|23 (2B8)|
 | D14      |            |            |           |   37   |46 (1A2)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|3 (1B2)|
+|          |            |            |           |        |27 (2A7)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|22 (2B7)|
 | D13      |            |            |           |   38   |44 (1A3)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|5 (1B3)|
+|          |            |            |           |        |29 (2A6)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|20 (2B6)|
 | D12      |            |            |           |   39   |43 (1A4)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|6 (1B4)|
+|          |            |            |           |        |30 (2A5)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|19 (2B5)|
 | GND      |            |            |           |   40   |           |            |            |
 | D11      |            |            |           |   41   |41 (1A5)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|8 (1B5)|
+|          |            |            |           |        |32 (2A4)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|17 (2B4)|
 | D10      |            |            |           |   42   |40 (1A6)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|9 (1B6)|
+|          |            |            |           |        |33 (2A3)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|16 (2B3)|
 | D9       |            |            |           |   43   |38 (1A7)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|11 (1B7)|
+|          |            |            |           |        |35 (2A2)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|14 (2B2)|
 | D8       |            |            |           |   44   |37 (1A8)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|12 (1B8)|
+|          |            |            |           |        |36 (2A1)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|13 (2B1)|
 | GND      |            |            |           |   45   |           |            |            |
 | D7       |            |            |           |   46   |36 (2A1)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|13 (2B1)|
+|          |            |            |           |        |37 (1A8)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|12 (1B8)|
 | D6       |            |            |           |   47   |35 (2A2)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|14 (2B2)|
+|          |            |            |           |        |38 (1A7)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|11 (1B7)|
 | D5       |            |            |           |   48   |33 (2A3)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|16 (2B3)|
+|          |            |            |           |        |40 (1A6)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|9 (1B6)|
 | D4       |            |            |           |   49   |32 (2A4)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|17 (2B4)|
+|          |            |            |           |        |41 (1A5)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|8 (1B5)|
 | GND      |            |            |           |   50   |           |            |            |
 | D3       |            |            |           |   51   |30 (2A5)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|19 (2B5)|
+|          |            |            |           |        |43 (1A4)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|6 (1B4)|
 | D2       |            |            |           |   52   |29 (2A6)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|20 (2B6)|
+|          |            |            |           |        |44 (1A3)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|5 (1B3)|
 | D1       |            |            |           |   53   |27 (2A7)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|22 (2B7)|
+|          |            |            |           |        |46 (1A2)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|3 (1B2)|
 | D0       |            |            |           |   54   |26 (2A8)|[U732](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u732-pio)|23 (2B8)|
-|          |            |            |           |        |47|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|2|
+|          |            |            |           |        |47 (1A1)|[U64](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#u64-pio)|2 (1B1)|
 | GND      |            |            |           |   55   |           |            |            |
 |          |            |            |           |   56   |           |            |            |
 |          |            |            |           |   57   |           |            |            |
