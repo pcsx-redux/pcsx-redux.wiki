@@ -5,6 +5,8 @@
 
 Note that the datasheet is about the H variant of the chip, which has a Bus Hold mechanism. This isn't the case on the original chip. See the [LVT-to-LVTH Conversion](https://www.ti.com/lit/an/scea010/scea010.pdf) document for more details.
 
+Its feature seems to be gating the address bus for the 68-pins PIO plug. The other devices that need access to the address bus seem to do so directly through the 100-pins bridge connector.
+
 # PIO Board
 ## U43-pio
 ### EPM7032LC44-10 - MAX 7000 Programmable Logic Device
