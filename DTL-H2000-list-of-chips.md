@@ -22,13 +22,13 @@ One odd particularity as of now is that the chip is sitting in between address l
 
 Note that the datasheet is about the H variant of the chip, which has a Bus Hold mechanism. This isn't the case on the original chip. See the [LVT-to-LVTH Conversion](https://www.ti.com/lit/an/scea010/scea010.pdf) document for more details.
 
-This chip is responsible for gating the data bus of the 68-pins PIO port. It is connected to the [U732](#u732) chip on the bridge connector side.
-
 ## U65-pio
 ### LVT16244 - 3.3v 16-bits buffers/drivers with 3-state outputs
 [Download datasheet](datasheets/sn54lvth16244a.pdf) - [Online datasheet](http://www.ti.com/lit/ds/symlink/sn54lvth16244a.pdf)
 
 Note that the datasheet is about the H variant of the chip, which has a Bus Hold mechanism. This isn't the case on the original chip. See the [LVT-to-LVTH Conversion](https://www.ti.com/lit/an/scea010/scea010.pdf) document for more details.
+
+This chip is responsible for gating the data bus of the 68-pins PIO port. It is connected to the [U732](#u732) chip on the bridge connector side.
 
 ## U730-pio
 ### EPM7160ELC84-12 - MAX 7000 Programmable Logic Device
