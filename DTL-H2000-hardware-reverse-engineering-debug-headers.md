@@ -1,4 +1,4 @@
-* CL801 - SBUS - Address 0 to 13 (SPU related?) + WRs
+* CL801 - SBUS - Address 0 to 13 (SPU related?) + !WRs
 
 | ODD | EVEN |
 |-|-|
