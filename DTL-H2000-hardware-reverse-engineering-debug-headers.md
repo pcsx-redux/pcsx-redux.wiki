@@ -148,7 +148,7 @@
 | DQ15 | ?? |
 | ?? | ?? |
 
-* CL828 - VRAM1 Data
+* CL828 - VRAM2 Data
 
 | ODD | EVEN |
 |-|-|
