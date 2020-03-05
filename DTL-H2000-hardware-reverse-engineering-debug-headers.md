@@ -113,9 +113,9 @@
 | A5 | A6 |
 | A7 | A8 |
 | GND | !CAS |
-| GND | *!RAS* |
-| !DT/!OE | *!WBL* |
-| *!WBU* | ?? |
+| GND | **!RAS** |
+| !DT/!OE | **!WBL** |
+| **!WBU** | ?? |
 | ?? | ?? |
 
 * CL826 - VRAM2 Address + misc shared signals in bold
@@ -129,8 +129,8 @@
 | A7 | A8 |
 | GND | !CAS |
 | GND | !DT/!OE |
-| *OSF* | *!SE* |
-| *SC* | ?? |
+| **OSF** | **!SE** |
+| **SC** | ?? |
 | ?? | ?? |
 
 * CL827 - VRAM1 Data
