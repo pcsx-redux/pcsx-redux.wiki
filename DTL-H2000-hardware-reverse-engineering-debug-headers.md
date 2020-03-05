@@ -1,3 +1,33 @@
+* CL801 - SBUS - Address 0 to 13 (SPU related?) + WRs
+
+| ODD | EVEN |
+|-|-|
+| GND | SA0 |
+| SA1 | SA2 |
+| SA3 | SA4 |
+| SA5 | SA6 |
+| SA7 | SA8 |
+| SA9 | SA10 |
+| SA11 | SA12 |
+| SA13 | !SWR0 |
+| !SWR1 | ?? |
+| ?? | ?? |
+
+* CL802 - SBUS - SBUS Data + !RD
+
+| ODD | EVEN |
+|-|-|
+| GND | SD0 |
+| SD1 | SD2 |
+| SD3 | SD4 |
+| SD5 | SD6 |
+| SD7 | SD8 |
+| SD9 | SD10 |
+| SD11 | SD12 |
+| SD13 | SD14 |
+| SD15 | !SRD |
+| ?? | ?? |
+
 * CL807 - DBUS Low 16-bits data + RAS0
 
 | ODD | EVEN |
