@@ -1,1 +1,2 @@
-[Hardware reverse engineering](DTL-H2000-hardware-reverse-engineering).
+* [https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-hardware-reverse-engineering-bridge](100 pins bridge)
+* [https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-hardware-reverse-engineering-debug-headers](Debug headers)
