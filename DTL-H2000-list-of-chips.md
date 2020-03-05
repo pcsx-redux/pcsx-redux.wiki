@@ -58,7 +58,9 @@ The chip is powered using 3.3v, and so all of its IO uses this voltage.
 
 Almost all of its 19 address lines are connected to the 100 pins bridge connector, except for pins 1 and 3, A18 and A7, which are connected to [U43](u43-pio) instead.
 
-Given the general behavior and speed, it would be extremely simple to replace this chip by a flash, given a small adapter PCB. The goal would be to easily reprogram the ROM to run different diagnostics or tests.
+Given the general behaviour and speed, it would be extremely simple to replace this chip by a flash, given a small adapter PCB. The goal would be to easily reprogram the ROM to run different diagnostics or tests.
+
+This is the ROM that boots the main MIPS CPU.
 
 ## U732-pio
 ### LVT16245 - 3.3-V 16-bus bus transceivers with 3-state outputs
@@ -71,11 +73,17 @@ This chip is responsible for gating the data bus of the following components on 
   - Note that 15 out of the 16 data lines are connected to the bios, and IO15/A-1 of the bios is used as an address line, as !BYTE is always asserted low, which feels like a waste of routing.
 - The [U730](#u730-pio) PLD.
   - Only the first 8 bits are connected.
-- The CDRom controller.
+- The CD-ROM controller.
   - Only the first 8 bits are connected.
 - The ISA FIFOs.
 
 It is connected to the [U64](#u64-pio) chip on its bridge connector side.
+
+
+## U733-pio
+### KM684000G-7 - 512Kx8 High Speed CMOS SRAM
+[Download datasheet](datasheets/Samsung-KM684000G.pdf) - [Online datasheet](https://web.archive.org/web/20200305101148/http://pdf.datasheetcatalog.com/datasheet_pdf/samsung-electronic/KM684000G-10_to_KM684000T-8.pdf)
+
 
 ## U737-pio
 ### LVT16244 - 3.3v 16-bits buffers/drivers with 3-state outputs
