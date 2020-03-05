@@ -103,3 +103,32 @@
 | VD31 | !CS7? |
 | GPU-145 (clock?) | ?? |
 
+* CL825 - VRAM1 Address + misc shared signals in bold
+
+| ODD | EVEN |
+|-|-|
+| GND | A0 |
+| A1 | A2 |
+| A3 | A4 |
+| A5 | A6 |
+| A7 | A8 |
+| GND | !CAS |
+| GND | *!RAS* |
+| !DT/!OE | *!WBL* |
+| *!WBU* | ?? |
+| ?? | ?? |
+
+* CL826 - VRAM2 Address + misc shared signals in bold
+
+| ODD | EVEN |
+|-|-|
+| GND | A0 |
+| A1 | A2 |
+| A3 | A4 |
+| A5 | A6 |
+| A7 | A8 |
+| GND | !CAS |
+| GND | !DT/!OE |
+| *OSF* | *!SE* |
+| *SC* | ?? |
+| ?? | ?? |
