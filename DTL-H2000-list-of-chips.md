@@ -82,7 +82,7 @@ It is connected to the [U64](#u64-pio) chip on its bridge connector side.
 
 ## U733-pio
 ### KM684000G-7 - 512Kx8 High Speed CMOS SRAM
-[Download datasheet](datasheets/Samsung-KM684000G.pdf) - [Online datasheet](https://web.archive.org/web/20200305101148/http://pdf.datasheetcatalog.com/datasheet_pdf/samsung-electronic/KM684000G-10_to_KM684000T-8.pdf)
+[Download datasheet](datasheets/Samsung-KM684000.pdf) - [Online datasheet](https://web.archive.org/web/20200305101148/http://pdf.datasheetcatalog.com/datasheet_pdf/samsung-electronic/KM684000G-10_to_KM684000T-8.pdf)
 
 
 ## U737-pio
