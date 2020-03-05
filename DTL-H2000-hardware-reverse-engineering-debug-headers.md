@@ -1,0 +1,75 @@
+* CL807 - DBUS Low 16-bits data + RAS0
+
+| ODD | EVEN |
+|-|-|
+| GND | DD0 |
+| DD1 | DD2 |
+| DD3 | DD4 |
+| DD5 | DD6 |
+| DD7 | DD8 |
+| DD9 | DD10 |
+| DD11 | DD12 |
+| DD13 | DD14 |
+| DD15 | !DRAS0 |
+| ?? | ?? |
+
+* CL809 - DBUS High 16-bits data + RAS1
+
+| ODD | EVEN |
+|-|-|
+| GND | DD16 |
+| DD17 | DD18 |
+| DD19 | DD20 |
+| DD21 | DD22 |
+| DD23 | DD24 |
+| DD25 | DD26 |
+| DD27 | DD28 |
+| DD29 | DD30 |
+| DD31 | !DRAS1 |
+| ?? | ?? |
+
+* CL811 - DBUS Addresses + CAS + !WR
+
+| ODD | EVEN |
+|-|-|
+| GND | DA0 |
+| DA1 | DA2 |
+| DA3 | DA4 |
+| DA5 | DA6 |
+| DA7 | DA8 |
+| DA9 | DA10 |
+| DA11 | !DCAS0 |
+| !DCAS1 | !DCAS2 |
+| !DCAS3 | !DWE |
+| ?? | ?? |
+
+* CL813 - VBUS Low 16 bits DATA + ??
+
+| ODD | EVEN |
+|-|-|
+| GND | VD0 |
+| VD1 | VD2 |
+| VD3 | VD4 |
+| VD5 | VD6 |
+| VD7 | VD8 |
+| VD9 | VD10 |
+| VD11 | VD12 |
+| VD13 | VD14 |
+| VD15 | GPU-155 (clock?) |
+| ?? | ?? |
+
+* CL814 - VBUS High 16 bits DATA + ??
+
+| ODD | EVEN |
+|-|-|
+| GND | VD16 |
+| VD17 | VD18 |
+| VD19 | VD20 |
+| VD21 | VD22 |
+| VD23 | VD24 |
+| VD25 | VD26 |
+| VD27 | VD28 |
+| VD29 | VD30 |
+| VD31 | !CS7? |
+| GPU-145 (clock?) | ?? |
+
