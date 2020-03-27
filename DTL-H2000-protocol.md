@@ -1,6 +1,6 @@
 ## Reset
 
-The reset sequence of the DTL-H2000 happens in two steps, with one argument. The argument to the RESETPS.EXE binary can be 0, 1 or 2, and they are representing the sort of reset being performed by the board. Usually, 1 is used and represent resetting into the DEX console.
+The reset sequence of the DTL-H2000 happens in two steps, with one argument. The argument to the RESETPS.EXE binary can be 0, 1 or 2, and they are representing the sort of reset being performed by the board. Usually, 1 is used and represent resetting into the DECI console.
 
 The simplest form of reset performed by the RESETPS.EXE binary is done through these two operations on the ISA bus:
 
