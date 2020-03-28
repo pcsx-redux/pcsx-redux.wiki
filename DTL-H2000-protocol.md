@@ -6,7 +6,7 @@ The simplest form of reset performed by the RESETPS.EXE binary is done through t
 
 ```
 OUT [baseAddr + 6], [resetCommand]
-OUT [baseAddr + 2], 0x71
+OUT [baseAddr + 4], 0x71
 ```
 
 All signs point to the fact that the [controller PLD](https://github.com/grumpycoders/pcsx-redux/wiki/DTL-H2000-list-of-chips#epm7160elc84-12---max-7000-programmable-logic-device) will hold the reset command value, and it'll be read at boot time by the bios. Therefore, the first `OUT` is most likely a write into that PLD's, which then will store it into a hardware register readable from the SBUS of the MIPS CPU.
