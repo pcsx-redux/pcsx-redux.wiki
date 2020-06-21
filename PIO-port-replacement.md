@@ -8,6 +8,8 @@ For reference, the connector on the motherboard is a male one, and the connector
 
 [This connector](https://www.digikey.com/product-detail/en/molex/0015921468/23-0015921468-ND/480913) almost matches the shape and form required to properly plug into the console. Using a dremel or any abrasion tool to remove the triangles on the edges would render the plug a perfect fit.
 
+However, if [this connector](https://www.digikey.com/product-detail/en/molex/0716612068/WM6555-ND/481236) is used to replace the PIO port of the console, then both the above plug and normal cart plugs can be used to connect to it. It's a perfect replacement for the console's connector, if you remove the two plastic tab on the bottom.
+
 # New connector pair
 
 Ideally, one would replace the motherboard connector with a VHDCI connector, in order to be backward compatible with the other carts. Unfortunately, finding a connector that has a matching footprint is proving difficult.
