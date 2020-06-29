@@ -8,10 +8,10 @@ In order to fully unlock the PIODev Board's capabilities, one needs to run the f
 This will do two things: enlarge the bus width to utilize the full 8MB memory map available, and speed up both reads and writes to the bus.
 
 # Current caveats
-The [current verilog code](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PIO-Dev/verilog) will forcibly try to utilize the `!CS2` line, meaning that if you do not have the [Switch Board](https://github.com/grumpycoders/pcsx-redux/wiki/Switch-Board) installed to hook into this signal, lots of bad things will happen. Enhancement of the verilog code should happen in the future to allow for the hardware configuration dip switches to indicate if `!CS2` needs an override or not.
+The [current verilog code](https://github.com/grumpycoders/pcsx-redux/tree/main/hardware/PIO-Dev/verilog) will forcibly try to utilize the `!CS2` line, meaning that if you do not have the [Switch Board](https://github.com/grumpycoders/pcsx-redux/wiki/Switch-Board) installed to hook into this signal, lots of bad things will happen. Enhancement of the verilog code should happen in the future to allow for the hardware configuration dip switches to indicate if `!CS2` needs an override or not.
 
 # Memory mapping
-The [current verilog code](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PIO-Dev/verilog) for the PIO Dev board is crude, and creates the following hardcoded memory mapping:
+The [current verilog code](https://github.com/grumpycoders/pcsx-redux/tree/main/hardware/PIO-Dev/verilog) for the PIO Dev board is crude, and creates the following hardcoded memory mapping:
 
 - `0x1f000000 - 0x1f1fffff`: soldered flash
 - `0x1f200000 - 0x1f3fffff`: socketed flash - also mirrored on `0xbfc00000` through the `!CS2` override.

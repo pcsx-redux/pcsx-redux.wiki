@@ -119,7 +119,7 @@ Most if not all of the components might be available for less in other locations
 ## Design - first version
 The goal for a first version of a replacement power supply is to be simple, cheap and versatile. The proposed design allows for several simple ways to power on and reset the machine. Being a full drop in replacement board isn't the goal however, so the buttons of the plastic shell won't activate anything, and the led won't light up.
 
-There are two variants of the proposed design, one for each pinout of the 3.3v regulator. Variant 1 uses the LM1117 pinout, and is available on [OSH Park](https://oshpark.com/shared_projects/Lxj1ORWs), and in the repository as [EAGLE and Gerber files](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PSXPWR-Variant1). Variant 2 uses the L7800 pinout for both the 8v and 3.3v regulators, and is available on [OSH Park](https://oshpark.com/shared_projects/ngJvxp0J), and in the repository as [EAGLE and Gerber files](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PSXPWR-Variant2).
+There are two variants of the proposed design, one for each pinout of the 3.3v regulator. Variant 1 uses the LM1117 pinout, and is available on [OSH Park](https://oshpark.com/shared_projects/Lxj1ORWs), and in the repository as [EAGLE and Gerber files](https://github.com/grumpycoders/pcsx-redux/tree/main/hardware/PSXPWR-Variant1). Variant 2 uses the L7800 pinout for both the 8v and 3.3v regulators, and is available on [OSH Park](https://oshpark.com/shared_projects/ngJvxp0J), and in the repository as [EAGLE and Gerber files](https://github.com/grumpycoders/pcsx-redux/tree/main/hardware/PSXPWR-Variant2).
 
 Both variants have exactly the same assembly layout.
 

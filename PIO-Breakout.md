@@ -2,7 +2,7 @@
 In order to properly develop and debug a piece of hardware on the PIO port, a breakout board can quickly become a very useful resource.
 
 # Design
-The breakout board design files are [committed into the repository](https://github.com/grumpycoders/pcsx-redux/tree/master/hardware/PIO-Breakout), and are available [through oskpark](https://oshpark.com/shared_projects/f7QNj0ld) too.
+The breakout board design files are [committed into the repository](https://github.com/grumpycoders/pcsx-redux/tree/main/hardware/PIO-Breakout), and are available [through oskpark](https://oshpark.com/shared_projects/f7QNj0ld) too.
 
 It is designed to act as a pass-through, with the same footprint as the genuine PIO connectors, provided that it is populated with the appropriate plugs. See the [replacement connector page](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-port-replacement) for some details about this.
 
