@@ -55,7 +55,7 @@ Some modifications exist to this PIO port that we will discuss in details. The p
 | A22 | 26 | 63 | A23 | |
 | !SRD | 30 | 64 | !SWR0 | |
 | !IN2 | 31 | 65 | !CS5 | These are non-connected signals, that are commonly reused to redirect the !IN2 and !CS5 signals |
-| SYSCLK1 | 32 | 66 | LRCLK | |
+| SYSCLK1 | 32 | 66 | LRCLK | | SYSCLK1 should be 33.86MHz
 | BCLK | 33 | 67 | SDIN | |
 | GND | 34 | 68 | GND | These are strong ground signals, meant for power distribution |
 
