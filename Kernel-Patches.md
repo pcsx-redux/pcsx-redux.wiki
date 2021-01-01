@@ -18,7 +18,7 @@ This one replaces the first 14 instructions of the exception handler. See https:
 | `addi $k0, 8`         | `sw   $v0, 0x08($k0)` |
 | `sw   $at, 0x04($k0)` | `sw   $v1, 0x0c($k0)` |
 | `sw   $v0, 0x08($k0)` | `sw   $ra, 0x7c($k0)` |
-| `sw   $v1, 0x0c($k0)` | `mfc0 $v0, Cause |
+| `sw   $v1, 0x0c($k0)` | `mfc0 $v0, Cause` |
 | `sw   $ra, 0x7c($k0)` | `nop` |
 
 The interesting part about this patch is that it'll keep the `jal getCop0CauseAndEPC` after these instructions intact, which will be redundant. The patch is likely to be done against an earlier version of the PSX Kernel.
