@@ -23,5 +23,5 @@ This one replaces the first 14 instructions of the exception handler. See https:
 
 The patch merely moves the first few instructions of the exception handler up by 2.
 
-The interesting part about it is that it'll keep the `jal getCop0CauseAndEPC` after these instructions intact, which will be redundant. The patch is likely to be done against an earlier version of the PSX Kernel.
+The interesting part about it is that it'll keep the `jal getCop0CauseAndEPC` after these instructions intact, which will be redundant. The patch is likely to be relevant only against an earlier version of the PSX Kernel.
 
