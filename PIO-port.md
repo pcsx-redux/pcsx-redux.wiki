@@ -96,7 +96,7 @@ Interestingly, this design makes it possible to plug a rectangular female cart p
 There are many different carts available for the PlayStation that connect onto the PIO port. They all function using the same principle. With the default BIOS settings, the !CS0 line is going low when the CPU tries to access data located at 0x1f000000, 0x9f000000 or 0xbf000000, up to 512KB. At boot time, right after its crt0 is done running, and probably somewhere at the top of its `main()` function, the BIOS does approximately run the following code:
 
 ```C
-if (memcpy(0x1f000084, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
+if (memcmp(0x1f000084, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
   ((void(*)(void))0x1f000080)();
 }
 ```
@@ -104,7 +104,7 @@ if (memcpy(0x1f000084, "Licensed by Sony Computer Entertainment Inc.", 44) == 0)
 Then, as the shell is done executing, and has returned to the BIOS to execute the loaded disc, the BIOS does run the following code:
 
 ```C
-if (memcpy(0x1f000004, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
+if (memcmp(0x1f000004, "Licensed by Sony Computer Entertainment Inc.", 44) == 0) {
   ((void(*)(void))0x1f000000)();
 }
 ```
