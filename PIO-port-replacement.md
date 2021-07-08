@@ -2,7 +2,7 @@
 
 The PlayStation PIO port is difficult to work with, because of how brittle it can be, and how difficult it is to find mating connectors.
 
-For reference, the connector on the motherboard is a male one, and the connector on the carts are female.
+For reference, the connector on the motherboard is a female one, and the connector on the carts are male, even though this is counter-intuitive a bit.
 
 # Almost matching cart plug
 
