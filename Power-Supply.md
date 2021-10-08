@@ -109,7 +109,7 @@ Heat sinks should be considered, such as https://www.amazon.com/gp/product/B07G5
 It is worth to note that if the LM1117-style pinout is used, the central pad is going to be energized with 3.3v, instead of being grounded like with the other pinout. Care needs to be taken.
 
 ### Reset controller
-While the original PSU monitors both the 8v and 3.3v circuits, it might be worth simply monitoring the 3.3v power rail. This results in easier logic to put in place. The [MCP100-315](http://ww1.microchip.com/downloads/en/devicedoc/11187f.pdf) is a good candidate.
+While the original PSU monitors both the 8v and 3.3v circuits, it might be worth simply monitoring the 3.3v power rail. This results in easier logic to put in place. The [MCP120-315](https://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf) is a good candidate.
 
 ### BoM
 Here is a digikey-only shopping cart for all the components, minus the PCB and the heatsinks: https://www.digikey.com/short/pv452t
