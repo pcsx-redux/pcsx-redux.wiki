@@ -56,9 +56,11 @@ The reset controller chip on the PSU will do 3 things:
 
 * Monitor the power levels of the 8v and 3.3v power rails
 * Listen for the user button for issuing a reset on the console
-* Debounce and ensure a minimum reset delay on power up and user reset
+* Debounce and ensure a minimum reset delay of 300ms on power up and user reset
 
 During testing, not providing a proper reset signal will sometime result in bootup glitches, up to complete system freeze.
+
+Importantly, the reset monitor chip is an open-drain output, which is important since devices connected to the reset line can pull the reset line low to issue a reset during gameplay. If replacing the chip, care must be taken to avoid using a push-pull mechanism, and use an open-drain too, otherwise this would create a short with any in-game reset device. The [MCP120-315](https://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf) is a good candidate to monitor the 3.3v line while keeping an open-drain output, and a 300ms minimum reset delay.
 
 ### Power consumption
 Preliminary tests shows that the console is consuming about one amp with no accessories connected. Further analysis is required.
