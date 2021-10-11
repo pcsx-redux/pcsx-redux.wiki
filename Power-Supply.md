@@ -64,7 +64,7 @@ During testing, not providing a proper reset signal will sometime result in boot
 Preliminary tests shows that the console is consuming about one amp with no accessories connected. Further analysis is required.
 
 ### Fuses
-There's a total of 5 SMD fuses located on the motherboard, which are all the same throughout all versions of the console, save it for the very last version of the psone, that changed them for more available versions of parts.
+There's a total of 5 SMD fuses located on the motherboard, which are all the same throughout all versions of the console, save it for the very last version of the psone, that changed them for more available versions of parts. The SMD footprint of the original fuses is 3x2.5mm j-lead, whereas the footprint of the latest psone model is 0603.
 
 * PS601 is a 0.8a fuse on the 8v line going to the drive's motors.
 * PS602 is a 0.8a fuse on the 8v line going to any of the external 8v lines, such as memory cards, controllers, or PIO.
