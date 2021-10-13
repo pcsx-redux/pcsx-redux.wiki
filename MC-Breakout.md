@@ -10,7 +10,10 @@ If ordering PCBs, it is potentially relevant to require ENIG plating for better 
 
 The bottom side of the PCB is in fact technically facing up when inserted into the PlayStation.
 
+Top side:
 [[https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/99860522d02b4e5ef35d7cd3de6969f6.png]]
+
+Bottom side:
 [[https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/d99069f1d48f11b3d9efc3eae76d7e14.png]]
 
 # Pinout
