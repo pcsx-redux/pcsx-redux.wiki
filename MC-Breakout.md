@@ -8,5 +8,10 @@ It is designed to fit snugly inside the memory card port, being the same width a
 
 If ordering PCBs, it is potentially relevant to require ENIG plating for better contact. If possible, one should request gold finger chamfering.
 
+The bottom side of the PCB is in fact technically facing up when inserted into the PlayStation.
+
+[[https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/99860522d02b4e5ef35d7cd3de6969f6.png]]
+[[https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/d99069f1d48f11b3d9efc3eae76d7e14.png]]
+
 # Pinout
 The signification of each signal is better described in the [esp sio development project](https://github.com/johnbaumann/esp-sio-dev). The signals are straight in the same order as the memory card connector itself.
