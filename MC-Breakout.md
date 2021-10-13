@@ -6,7 +6,7 @@ The breakout board design files are [committed into the repository](https://gith
 
 It is designed to fit snugly inside the memory card port, being the same width as a normal memory card. Unlike a genuine memory card however, it won't have the vertical walls inside to guide it through properly. It may require a little bit of jiggling to insert properly, pressing upwards to make sure you're working against the flap spring. While it's going to be snug enough to not rotate in the slot, it may stoop a little as it won't have the full plastic shell to hold it straight.
 
-If ordering PCBs, it is potentially relevant to require ENIG plating for better contact. If possible, one should request gold finger chamfering.
+If ordering PCBs, it is potentially relevant to require ENIG plating for better contact. If possible, one should request gold finger chamfering. A 2mm thick PCB should be preferred for the best contact, but may be prohibitively expensive, and a standard 1.6mm thick PCB can still do the trick.
 
 The bottom side of the PCB is in fact technically facing up when inserted into the PlayStation.
 
