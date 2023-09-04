@@ -8,7 +8,7 @@ The idea behind cybdyn's Switch Board is that it acts as a physical dual pole do
 
 The Switch Board schematics are fairly straightfoward to understand:
 
-[[https://ps-io.com/wp-content/uploads/SCHEME.png]]
+![Switch Board Schematics](https://github.com/grumpycoders/pcsx-redux/assets/7281574/306689ad-a269-48d2-bd7d-ca74d7b9b246)
 
 Thus, the [PIO Breakout board](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-Breakout) indicates pins 31 and 65 as `!CS5` and `!IN2` respectively.
 
