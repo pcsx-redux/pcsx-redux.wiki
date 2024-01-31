@@ -4,6 +4,10 @@ The PlayStation PIO port is difficult to work with, because of how brittle it ca
 
 For reference, the connector on the motherboard is a female one, and the connector on the carts are male, even though this is counter-intuitive a bit.
 
+# Perfect match
+
+[This online store](https://store.phenommod.com/index.php?route=product/product&path=74&product_id=103) managed to find an actual manufacturer for the original connector, and is stocking them. This is a great opportunity for developers and enthusiasts alike, in order to build custom PIO carts for the PS1.
+
 # Almost matching cart plug
 
 [This connector](https://www.digikey.com/product-detail/en/molex/0015921468/23-0015921468-ND/480913) almost matches the shape and form required to properly plug into the console. Using a dremel or any abrasion tool to remove the triangles on the edges would render the plug a perfect fit.
