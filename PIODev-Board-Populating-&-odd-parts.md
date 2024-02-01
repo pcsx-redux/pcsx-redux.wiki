@@ -8,7 +8,7 @@ The 2x8 and 2x5 debugging headers mentioned in the BoM file are expensive for wh
 This is the only part that seems to only be sourceable through [eBay and others](https://www.ebay.com/itm/1PCS-TSOP48-TSOP-48-Socket-For-Programmer-NAND-FLASH-IC-NEW-S/182395938731?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649).
 
 ## The PIO plug
-It is virtually impossible to source the port as is. There is a page dedicated to [talk about replacing it](https://github.com/grumpycoders/pcsx-redux/wiki/PIO-port-replacement). Other alternatives might include vampirizing the plug from an older cheat cart, such as the [MP3Station](https://www.amazon.com/mentalKase%C2%AE-MP3Station-Player-Gameshark-Enhancer-PlayStation/dp/B0147WIIKA/ref=cm_cr_arp_d_product_top?ie=UTF8). Also, the last known active manufacturer for PlayStation carts is [cybdyn](https://cybdyn-systems.com.au/) with their [PSIO](https://ps-io.com/) cart. They might be keen on parting with a few pieces if asked nicely.
+Stocks have been found for this connector, and an online reseller has stocked them. You can purchase the port here: https://store.phenommod.com/index.php?route=product/product&path=74&product_id=103
 
 # JLCPCB aftercare
 When building a [PIO Dev Board](https://github.com/grumpycoders/pcsx-redux/wiki/PIODev-Board), while ordering on jlcpcb, the top layer will not be populated. Here are instructions to populate it.
