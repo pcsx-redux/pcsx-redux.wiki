@@ -42,17 +42,17 @@ Some modifications exist to this PIO port that we will discuss in details. The p
 | GND | 16 | 50 | GND | These are somewhat weak ground signals, but their proximity to power may be a bad idea to cut and reuse |
 | 3.3v | 17 | 51 | 3.3v | |
 | 8v | 18 | 52 | 8v | |
-| GND | 16 | 53 | GND | These are somewhat weak ground signals, but their proximity to power may be a bad idea to cut and reuse |
-| A4 | 17 | 54 | A5 | |
-| A6 | 18 | 55 | A7 | |
-| A8 | 19 | 56 | A9 | |
-| A10 | 20 | 57 | A11 | |
-| A12 | 21 | 58 | A13 | |
-| A14 | 22 | 59 | A15 | |
-| A16 | 23 | 60 | A17 | |
-| A18 | 24 | 61 | A19 | |
-| A20 | 25 | 62 | A21 | |
-| A22 | 26 | 63 | A23 | |
+| GND | 19 | 53 | GND | These are somewhat weak ground signals, but their proximity to power may be a bad idea to cut and reuse |
+| A4 | 20 | 54 | A5 | |
+| A6 | 21 | 55 | A7 | |
+| A8 | 22 | 56 | A9 | |
+| A10 | 23 | 57 | A11 | |
+| A12 | 24 | 58 | A13 | |
+| A14 | 25 | 59 | A15 | |
+| A16 | 26 | 60 | A17 | |
+| A18 | 27 | 61 | A19 | |
+| A20 | 28 | 62 | A21 | |
+| A22 | 29 | 63 | A23 | |
 | !SRD | 30 | 64 | !SWR0 | |
 | !IN2 | 31 | 65 | !CS5 | These are non-connected signals, that are commonly reused to redirect the !IN2 and !CS5 signals |
 | SYSCLK1 | 32 | 66 | LRCLK | | SYSCLK1 should be 33.86MHz
