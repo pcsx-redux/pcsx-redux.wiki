@@ -6,7 +6,7 @@ For reference, the connector on the motherboard is a female one, and the connect
 
 # Perfect match
 
-[This online store](https://store.phenommod.com/index.php?route=product/product&path=74&product_id=103) managed to find an actual manufacturer for the original connector, and is stocking them. This is a great opportunity for developers and enthusiasts alike, in order to build custom PIO carts for the PS1.
+[This online store](https://store.phenommod.com/?product=pio-connector) managed to find an actual manufacturer for the original connector, and is stocking them. This is a great opportunity for developers and enthusiasts alike, in order to build custom PIO carts for the PS1.
 
 # Almost matching cart plug
 
