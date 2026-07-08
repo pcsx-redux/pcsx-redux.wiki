@@ -10,9 +10,9 @@ For reference, the connector on the motherboard is a female one, and the connect
 
 # Almost matching cart plug
 
-[This connector](https://www.digikey.com/product-detail/en/molex/0015921468/23-0015921468-ND/480913) almost matches the shape and form required to properly plug into the console. Using a dremel or any abrasion tool to remove the triangles on the edges would render the plug a perfect fit.
+[This connector](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1-1734331-7/1864036) almost matches the shape and form required to properly plug into the console. Using a dremel or any abrasion tool to remove the triangles on the edges would render the plug a perfect fit.
 
-However, if [this connector](https://www.digikey.com/product-detail/en/molex/0716612068/WM6555-ND/481236) is used to replace the PIO port of the console, then both the above plug and normal cart plugs can be used to connect to it. It's a perfect replacement for the console's connector, if you remove the two plastic tab on the bottom.
+However, if [this connector](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1734099-7/1121333) is used to replace the PIO port of the console, then both the above plug and normal cart plugs can be used to connect to it. It's a perfect replacement for the console's connector, if you remove the two plastic tab on the bottom.
 
 # New connector pair
 
