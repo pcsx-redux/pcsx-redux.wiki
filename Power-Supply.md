@@ -21,7 +21,9 @@ Some of the early models have a different 7-pins plug, with the following pinout
 
 | 1  | 2   | 3    | 4   | 5    | 6   | 7      |
 |----|-----|------|-----|------|-----|--------|
-| 8V | GND | 3.3V | GND | 3.3V | GND | !RESET |
+| 8V | GND | 3.3V | GND | 3.5V standby | GND | !RESET |
+
+On the 7-pins plug, pin 5 is not behind the power switch: it stays live whenever the power supply is plugged in, reading about 3.5v with the console switched off and on alike.
 
 The motherboard then breakouts the power plug into the following subrails:
 
